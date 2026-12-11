@@ -4,7 +4,8 @@
     "title": "Zdravo, ja sam <brand>{name}</brand>.",
     "lead": "Portfolio softverskog inženjera.",
     "viewProjects": "Pogledaj projekte",
-    "getInTouch": "Javi se"
+    "getInTouch": "Javi se",
+    "portraitAlt": "Portret: {name}"
   },
   "projects": {
     "title": "Projekti",

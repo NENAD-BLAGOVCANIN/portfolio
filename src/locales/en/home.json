@@ -4,7 +4,8 @@
     "title": "Hi, I'm <brand>{name}</brand>.",
     "lead": "Software developer portfolio.",
     "viewProjects": "View projects",
-    "getInTouch": "Get in touch"
+    "getInTouch": "Get in touch",
+    "portraitAlt": "Portrait of {name}"
   },
   "projects": {
     "title": "Projects",
