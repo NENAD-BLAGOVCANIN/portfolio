@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Briefcase, Globe, Mail, MapPin } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
-import portrait from "@/assets/portrait.webp";
+import portrait from "@/assets/portrait.png";
 import { LinkedinIcon } from "@/components/icons/linkedin";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
