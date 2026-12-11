@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 
 import { Badge } from "@/components/ui/badge";
@@ -6,12 +7,54 @@ import type { ExperienceEntry } from "@/content/experience";
 import { localize } from "@/content/localized";
 import { cn } from "@/lib/utils";
 
+/**
+ * The company's logo on a white tile, as LinkedIn shows them: most logos are
+ * drawn for a white ground, so the tile stays white in dark mode too. Shown
+ * as supplied - not recoloured or cropped. Without a logo, the initial.
+ */
+function CompanyMark({
+  entry,
+  compact,
+}: {
+  entry: ExperienceEntry;
+  compact: boolean;
+}) {
+  const size = compact ? "size-10" : "size-12";
+
+  if (entry.logo) {
+    return (
+      <Image
+        src={entry.logo}
+        alt=""
+        sizes={compact ? "40px" : "48px"}
+        className={cn(
+          size,
+          "shrink-0 rounded-lg border bg-white object-contain",
+        )}
+      />
+    );
+  }
+
+  return (
+    <span
+      aria-hidden
+      className={cn(
+        size,
+        "flex shrink-0 items-center justify-center rounded-lg border bg-muted text-base font-semibold text-muted-foreground",
+      )}
+    >
+      {entry.company.charAt(0).toUpperCase()}
+    </span>
+  );
+}
+
 function formatDate(value: string, locale: string): string {
   const [year, month] = value.split("-").map(Number);
   if (!month) return String(year);
-  return new Intl.DateTimeFormat(locale, { month: "short", year: "numeric" }).format(
-    new Date(Date.UTC(year, month - 1, 1)),
-  );
+  return new Intl.DateTimeFormat(locale, {
+    month: "short",
+    year: "numeric",
+  }).format(new Date(Date.UTC(year, month - 1, 1)));
 }
 
 /**
@@ -44,63 +87,84 @@ export function ExperienceList({
             key={`${entry.company}-${entry.start}`}
             className="grid gap-2 py-6 sm:grid-cols-[10rem_1fr] sm:gap-8 lg:py-8"
           >
-            <Typography variant="body2" color="secondary" className="tabular-nums">
+            <Typography
+              variant="body2"
+              color="secondary"
+              className="tabular-nums"
+            >
               {dates}
             </Typography>
 
-            <div className="space-y-3">
-              <div>
-                <Typography as="h3" variant="h5">
-                  {localize(entry.role, locale)}
-                </Typography>
-                <Typography variant="body2" color="secondary">
-                  {entry.companyUrl ? (
-                    <a
-                      href={entry.companyUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="font-medium text-foreground underline-offset-4 hover:underline"
-                    >
-                      {entry.company}
-                    </a>
-                  ) : (
-                    <span className="font-medium text-foreground">{entry.company}</span>
-                  )}
-                  {" · "}
-                  {t(`type.${entry.type}`)}
-                </Typography>
-                <Typography variant="caption">
-                  {localize(entry.location, locale)} · {t(`workMode.${entry.workMode}`)}
-                </Typography>
-              </div>
+            <div className="flex gap-4">
+              <CompanyMark entry={entry} compact={compact} />
 
-              {compact ? (
-                <Typography variant="body2" color="secondary" className="max-w-3xl">
-                  {localize(entry.summary, locale)}
-                </Typography>
-              ) : (
-                <div className="max-w-3xl space-y-3">
-                  {(entry.description[locale as keyof typeof entry.description] ?? entry.description.en).map(
-                    (paragraph) => (
-                      <Typography key={paragraph.slice(0, 32)} variant="body2" color="secondary">
+              <div className="min-w-0 flex-1 space-y-3">
+                <div>
+                  <Typography as="h3" variant="h5">
+                    {localize(entry.role, locale)}
+                  </Typography>
+                  <Typography variant="body2" color="secondary">
+                    {entry.companyUrl ? (
+                      <a
+                        href={entry.companyUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-medium text-foreground underline-offset-4 hover:underline"
+                      >
+                        {entry.company}
+                      </a>
+                    ) : (
+                      <span className="font-medium text-foreground">
+                        {entry.company}
+                      </span>
+                    )}
+                    {" · "}
+                    {t(`type.${entry.type}`)}
+                  </Typography>
+                  <Typography variant="caption">
+                    {localize(entry.location, locale)} ·{" "}
+                    {t(`workMode.${entry.workMode}`)}
+                  </Typography>
+                </div>
+
+                {compact ? (
+                  <Typography
+                    variant="body2"
+                    color="secondary"
+                    className="max-w-3xl"
+                  >
+                    {localize(entry.summary, locale)}
+                  </Typography>
+                ) : (
+                  <div className="max-w-3xl space-y-3">
+                    {(
+                      entry.description[
+                        locale as keyof typeof entry.description
+                      ] ?? entry.description.en
+                    ).map((paragraph) => (
+                      <Typography
+                        key={paragraph.slice(0, 32)}
+                        variant="body2"
+                        color="secondary"
+                      >
                         {paragraph}
                       </Typography>
-                    ),
-                  )}
-                </div>
-              )}
+                    ))}
+                  </div>
+                )}
 
-              {!compact && entry.stack.length > 0 && (
-                <ul className="flex flex-wrap gap-1.5">
-                  {entry.stack.map((tech) => (
-                    <li key={tech}>
-                      <Badge variant="outline" className="font-normal">
-                        {tech}
-                      </Badge>
-                    </li>
-                  ))}
-                </ul>
-              )}
+                {!compact && entry.stack.length > 0 && (
+                  <ul className="flex flex-wrap gap-1.5">
+                    {entry.stack.map((tech) => (
+                      <li key={tech}>
+                        <Badge variant="outline" className="font-normal">
+                          {tech}
+                        </Badge>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
             </div>
           </li>
         );

@@ -1,3 +1,10 @@
+import type { StaticImageData } from "next/image";
+
+import beebucketLogo from "@/assets/logos/beebucket.jpeg";
+import beyondSecurityLogo from "@/assets/logos/beyond-security.jpeg";
+import empriumLogo from "@/assets/logos/emprium.jpeg";
+import nexyoLogo from "@/assets/logos/nexyo.jpeg";
+import singularityLogo from "@/assets/logos/singularity.jpeg";
 import type { Localized } from "@/content/localized";
 
 export type EmploymentType = "fullTime" | "partTime" | "freelance" | "contract";
@@ -6,6 +13,8 @@ export type WorkMode = "onSite" | "hybrid" | "remote";
 export interface ExperienceEntry {
   company: string;
   companyUrl?: string;
+  /** The company's own logo, square and unaltered. Without one, an initial tile shows. */
+  logo?: StaticImageData;
   role: Localized;
   type: EmploymentType;
   workMode: WorkMode;
@@ -25,6 +34,7 @@ export interface ExperienceEntry {
 export const experience: ExperienceEntry[] = [
   {
     company: "beyond security Italy S.r.L.",
+    logo: beyondSecurityLogo,
     role: { en: "Full Stack Software Developer", "sr-Latn": "Full-stack softverski programer" },
     type: "fullTime",
     workMode: "hybrid",
@@ -54,6 +64,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     company: "beebucket",
+    logo: beebucketLogo,
     role: { en: "Senior Frontend Developer", "sr-Latn": "Senior frontend programer" },
     type: "fullTime",
     workMode: "remote",
@@ -83,6 +94,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     company: "nexyo",
+    logo: nexyoLogo,
     role: { en: "Frontend Developer", "sr-Latn": "Frontend programer" },
     type: "freelance",
     workMode: "remote",
@@ -110,6 +122,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     company: "emprium",
+    logo: empriumLogo,
     role: { en: "Frontend Developer", "sr-Latn": "Frontend programer" },
     type: "freelance",
     workMode: "remote",
@@ -135,6 +148,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     company: "Singularity.IS",
+    logo: singularityLogo,
     role: { en: "Full Stack Software Developer", "sr-Latn": "Full-stack softverski programer" },
     type: "fullTime",
     workMode: "onSite",
