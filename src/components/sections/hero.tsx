@@ -9,7 +9,7 @@ import { siteConfig } from "@/config/site";
 
 export function Hero() {
   return (
-    <Section id="about" size="xl">
+    <Section size="xl">
       <div className="mx-auto flex flex-col items-center text-center">
         <Badge variant="secondary" className="mb-6">
           Software developer
@@ -31,7 +31,7 @@ export function Hero() {
             element through and drops the icon props. */}
         <div className="mt-8 flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row">
           <Button size="lg" asChild>
-            <Link href="/#projects">
+            <Link href="/#work">
               View projects
               <ArrowRight />
             </Link>

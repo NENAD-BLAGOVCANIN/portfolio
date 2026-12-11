@@ -23,7 +23,7 @@ export function Footer() {
             </Typography>
           </div>
 
-          <nav className="flex gap-6">
+          <nav aria-label="Footer" className="flex flex-wrap gap-6">
             {siteConfig.nav.map((link) => (
               <NavLink key={link.href} href={link.href}>
                 {link.label}

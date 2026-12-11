@@ -12,7 +12,7 @@ const projects = [
 
 export function Projects() {
   return (
-    <Section id="projects" background="muted">
+    <Section id="work" background="muted">
       <SectionHeader title="Projects" description="A selection of things I've built." />
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((project) => (
