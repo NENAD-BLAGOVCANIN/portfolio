@@ -102,23 +102,14 @@ export async function Hero() {
           </div>
         </div>
 
-        {/*
-         * No frame: the photo is cut out of its background and fades out at
-         * the shoulders, so it sits straight on the page in either theme. The
-         * blurred brand glow behind it is what holds it in place.
-         * On small screens it comes first, above the heading.
-         */}
-        <div className="relative -order-1 mx-auto w-28 sm:w-40 lg:order-none lg:w-52 xl:w-56">
-          <div
-            aria-hidden
-            className="absolute inset-x-[8%] top-[12%] bottom-[18%] rounded-full bg-brand/25 blur-3xl dark:bg-brand/20"
-          />
+        {/* On small screens the photo comes first, above the heading. */}
+        <div className="-order-1 mx-auto w-32 overflow-hidden rounded-xl border sm:w-40 lg:order-none lg:w-52 xl:w-56">
           <Image
             src={portrait}
             alt={t("portraitAlt", { name: siteConfig.name })}
             preload
-            sizes="(min-width: 1280px) 240px, (min-width: 1024px) 208px, 160px"
-            className="relative mx-auto h-auto max-h-[50svh] w-auto"
+            sizes="(min-width: 1280px) 224px, (min-width: 1024px) 208px, 160px"
+            className="block h-auto w-full"
           />
         </div>
       </div>
