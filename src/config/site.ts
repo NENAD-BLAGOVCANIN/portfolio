@@ -1,6 +1,9 @@
 import type * as React from "react";
 
+import { Mail } from "lucide-react";
+
 import { GithubIcon } from "@/components/icons/github";
+import { LinkedinIcon } from "@/components/icons/linkedin";
 
 export const siteConfig = {
   name: "Nenad Blagov",
@@ -32,5 +35,7 @@ export const siteConfig = {
   contactHref: "/#contact",
   socials: [
     { label: "GitHub", href: "https://github.com/NENAD-BLAGOVCANIN", icon: GithubIcon },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/nenad-blagovcanin/", icon: LinkedinIcon },
+    { label: "Email", href: "mailto:nenadblagovcanin2@gmail.com", icon: Mail },
   ] satisfies { label: string; href: string; icon: React.ComponentType<React.ComponentProps<"svg">> }[],
 } as const;
