@@ -1,10 +1,15 @@
 {
   "hero": {
-    "badge": "Software developer",
+    "badge": "Full-stack software engineer",
     "title": "Hi, I'm <brand>{name}</brand>.",
-    "lead": "Software developer portfolio.",
+    "lead": "I build web and mobile products end to end, from the database and API to the interface people use. Since 2022 I've shipped work for a software company, freelance clients and my own startups.",
+    "experience": "{years}+ years of experience",
+    "location": "Istočno Sarajevo, Bosnia and Herzegovina",
+    "remote": "Open to remote",
+    "stack": "Core stack",
     "viewProjects": "View projects",
-    "getInTouch": "Get in touch",
+    "email": "Email me",
+    "linkedin": "LinkedIn",
     "portraitAlt": "Portrait of {name}"
   },
   "projects": {
