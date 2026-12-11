@@ -28,7 +28,7 @@ export async function Hero() {
 
   return (
     <Section size="lg" className="overflow-hidden pt-8 sm:pt-20">
-      <div className="grid items-center gap-6 sm:gap-10 lg:grid-cols-[1fr_auto] lg:gap-16">
+      <div className="grid items-center gap-6 sm:gap-10 lg:grid-cols-[1fr_auto] lg:gap-12">
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
           <Badge variant="secondary" className="mb-5">
             {t("badge")}
@@ -108,7 +108,7 @@ export async function Hero() {
          * blurred brand glow behind it is what holds it in place.
          * On small screens it comes first, above the heading.
          */}
-        <div className="relative -order-1 mx-auto w-28 sm:w-40 lg:order-none lg:mr-8 lg:w-52 xl:w-60">
+        <div className="relative -order-1 mx-auto w-28 sm:w-40 lg:order-none lg:w-52 xl:w-56">
           <div
             aria-hidden
             className="absolute inset-x-[8%] top-[12%] bottom-[18%] rounded-full bg-brand/25 blur-3xl dark:bg-brand/20"
