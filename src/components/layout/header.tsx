@@ -3,19 +3,17 @@
 import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ArrowRight, FileText, Menu, X } from "lucide-react";
+import { ArrowRight, Menu, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { MenuRow } from "@/components/ui/menu-row";
 import { Separator } from "@/components/ui/separator";
-import { Availability } from "@/components/layout/availability";
 import {
   LanguageMenuRows,
   LanguageSwitcher,
 } from "@/components/layout/language-switcher";
-import { Monogram } from "@/components/layout/monogram";
 import { NavLink } from "@/components/layout/nav-link";
 import { ThemeMenuRows, ThemeToggle } from "@/components/layout/theme-toggle";
 import { siteConfig } from "@/config/site";
@@ -25,13 +23,9 @@ import { cn } from "@/lib/utils";
 const SECTION_IDS = siteConfig.nav.flatMap((link) => (link.section ? [link.section] : []));
 
 /**
- * Mark and section links held left, everything else held right. Below `lg`
- * the links, language and theme fold into a menu under the bar.
+ * Section links on the left; language, theme and Contact on the right. Below
+ * `lg` the links, language and theme fold into a menu under the bar.
  * Transparent at the top of the page, frosted once you scroll.
- *
- * Right-hand side, in order of how much it asks of the visitor: a status pill
- * (read only), language and theme, the résumé (one click, no commitment), and
- * the one brand-coloured action on the page - get in touch.
  */
 export function Header({ className }: { className?: string }) {
   const t = useTranslations("layout");
@@ -68,41 +62,29 @@ export function Header({ className }: { className?: string }) {
           aria-label={t("header.primaryNav")}
           className="flex items-center justify-between gap-6"
         >
-          <div className="flex items-center gap-8">
-            <Monogram />
+          <ul className="hidden items-center gap-1 lg:-ml-3 lg:flex">
+            {siteConfig.nav.map((link) => {
+              const active = isActive(link);
+              return (
+                <li key={link.href}>
+                  <NavLink
+                    href={link.href}
+                    aria-current={active ? "page" : undefined}
+                    className={cn(
+                      "rounded-md px-3 py-2 hover:bg-accent/60",
+                      active && "bg-accent text-foreground",
+                    )}
+                  >
+                    {t(`nav.${link.key}`)}
+                  </NavLink>
+                </li>
+              );
+            })}
+          </ul>
 
-            <ul className="hidden items-center gap-1 lg:flex">
-              {siteConfig.nav.map((link) => {
-                const active = isActive(link);
-                return (
-                  <li key={link.href}>
-                    <NavLink
-                      href={link.href}
-                      aria-current={active ? "page" : undefined}
-                      className={cn(
-                        "rounded-md px-3 py-2 hover:bg-accent/60",
-                        active && "bg-accent text-foreground",
-                      )}
-                    >
-                      {t(`nav.${link.key}`)}
-                    </NavLink>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-
-          <div className="flex items-center gap-2">
-            <Availability className="hidden xl:inline-flex" />
+          <div className="ml-auto flex items-center gap-2">
             <LanguageSwitcher className="hidden lg:inline-flex" />
             <ThemeToggle className="hidden lg:inline-flex" />
-
-            <Button variant="secondary" asChild className="hidden lg:inline-flex">
-              <a href={siteConfig.resumeUrl} target="_blank" rel="noopener noreferrer">
-                <FileText />
-                {t("header.resume")}
-              </a>
-            </Button>
 
             <Button asChild className="hidden md:inline-flex">
               <Link href={siteConfig.contactHref}>
@@ -127,8 +109,6 @@ export function Header({ className }: { className?: string }) {
           <div className="lg:hidden">
             <Separator className="my-4" />
 
-            <Availability className="mb-3" />
-
             <div className="flex flex-col gap-0.5">
               {siteConfig.nav.map((link) => (
                 <MenuRow key={link.href} href={link.href} onClick={close}>
@@ -139,20 +119,12 @@ export function Header({ className }: { className?: string }) {
 
             <Separator className="my-4" />
 
-            <div className="flex flex-col gap-2">
-              <Button asChild className="w-full">
-                <Link href={siteConfig.contactHref} onClick={close}>
-                  {t("header.contact")}
-                  <ArrowRight />
-                </Link>
-              </Button>
-              <Button variant="secondary" asChild className="w-full">
-                <a href={siteConfig.resumeUrl} target="_blank" rel="noopener noreferrer">
-                  <FileText />
-                  {t("header.resume")}
-                </a>
-              </Button>
-            </div>
+            <Button asChild className="w-full">
+              <Link href={siteConfig.contactHref} onClick={close}>
+                {t("header.contact")}
+                <ArrowRight />
+              </Link>
+            </Button>
 
             <Separator className="my-4" />
 
