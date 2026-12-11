@@ -1,8 +1,12 @@
+import { useTranslations } from "next-intl";
+
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
 /** A quiet status pill: a pulsing brand dot and one line of text. */
 export function Availability({ className }: { className?: string }) {
+  const t = useTranslations("layout.header");
+
   if (!siteConfig.availability.available) return null;
 
   return (
@@ -16,7 +20,7 @@ export function Availability({ className }: { className?: string }) {
         <span className="absolute inline-flex size-full animate-ping rounded-full bg-brand opacity-60 motion-reduce:animate-none" />
         <span className="relative inline-flex size-2 rounded-full bg-brand" />
       </span>
-      {siteConfig.availability.label}
+      {t("available")}
     </span>
   );
 }

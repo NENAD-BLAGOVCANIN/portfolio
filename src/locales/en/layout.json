@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "Nenad Blagovcanin - Software developer",
+    "description": "Software developer portfolio."
+  },
+  "role": "Software Developer",
+  "nav": {
+    "work": "Work",
+    "about": "About",
+    "experience": "Experience",
+    "writing": "Writing"
+  },
+  "header": {
+    "home": "home",
+    "contact": "Get in touch",
+    "resume": "Résumé",
+    "available": "Available for work",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "primaryNav": "Main"
+  },
+  "language": {
+    "change": "Change language"
+  },
+  "theme": {
+    "change": "Change theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "footer": {
+    "tagline": "Software developer portfolio.",
+    "nav": "Footer"
+  }
+}

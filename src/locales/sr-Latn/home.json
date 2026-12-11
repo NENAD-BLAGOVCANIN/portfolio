@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "badge": "Softverski inženjer",
+    "title": "Zdravo, ja sam <brand>{name}</brand>.",
+    "lead": "Portfolio softverskog inženjera.",
+    "viewProjects": "Pogledaj projekte",
+    "getInTouch": "Javi se"
+  },
+  "projects": {
+    "title": "Projekti",
+    "description": "Izbor stvari koje sam napravio.",
+    "placeholder": "Kratak opis projekta."
+  },
+  "contact": {
+    "title": "Hajde da sarađujemo",
+    "description": "Kontakt podaci uskoro.",
+    "github": "Pronađi me na GitHub-u"
+  }
+}

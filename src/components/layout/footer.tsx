@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
@@ -8,6 +9,8 @@ import { NavLink } from "@/components/layout/nav-link";
 import { siteConfig } from "@/config/site";
 
 export function Footer() {
+  const t = useTranslations("layout");
+
   return (
     <footer className="w-full border-t bg-muted/30">
       <Container className="pt-12 pb-6 lg:pt-16">
@@ -19,14 +22,14 @@ export function Footer() {
               </Typography>
             </Link>
             <Typography variant="body2" color="secondary" className="max-w-xs">
-              {siteConfig.description}
+              {t("footer.tagline")}
             </Typography>
           </div>
 
-          <nav aria-label="Footer" className="flex flex-wrap gap-6">
+          <nav aria-label={t("footer.nav")} className="flex flex-wrap gap-6">
             {siteConfig.nav.map((link) => (
               <NavLink key={link.href} href={link.href}>
-                {link.label}
+                {t(`nav.${link.key}`)}
               </NavLink>
             ))}
           </nav>

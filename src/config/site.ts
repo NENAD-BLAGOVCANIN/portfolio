@@ -4,12 +4,12 @@ import { GithubIcon } from "@/components/icons/github";
 
 export const siteConfig = {
   name: "Nenad Blagovcanin",
-  title: "Nenad Blagovcanin — Portfolio",
   initials: "NB",
-  role: "Software Developer",
-  description: "Software developer portfolio.",
-  /** Shown as the pill in the header. Set `available: false` to hide it. */
-  availability: { available: true, label: "Available for work" },
+  /**
+   * Shown as the pill in the header. Set `available: false` to hide it. Its
+   * text, the role and the nav labels are under `layout` in `src/locales/`.
+   */
+  availability: { available: true },
   /** Mock: drop a real file at public/resume.pdf. */
   resumeUrl: "/resume.pdf",
   /**
@@ -17,11 +17,12 @@ export const siteConfig = {
    * header knows which link to highlight. Writing is its own page (mock).
    */
   nav: [
-    { label: "Work", href: "/#work", section: "work" },
-    { label: "About", href: "/#about", section: "about" },
-    { label: "Experience", href: "/#experience", section: "experience" },
-    { label: "Writing", href: "/writing", section: null },
+    { key: "work", href: "/#work", section: "work" },
+    { key: "about", href: "/#about", section: "about" },
+    { key: "experience", href: "/#experience", section: "experience" },
+    { key: "writing", href: "/writing", section: null },
   ],
+  contactHref: "/#contact",
   socials: [
     { label: "GitHub", href: "https://github.com/NENAD-BLAGOVCANIN", icon: GithubIcon },
   ] satisfies { label: string; href: string; icon: React.ComponentType<React.ComponentProps<"svg">> }[],

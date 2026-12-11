@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { Check, Monitor, Moon, Sun, type LucideIcon } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -14,10 +15,11 @@ import { MenuRow } from "@/components/ui/menu-row";
 import { useTheme, type ThemePreference } from "@/lib/theme-context";
 import { cn } from "@/lib/utils";
 
-const OPTIONS: { value: ThemePreference; label: string; icon: LucideIcon }[] = [
-  { value: "light", label: "Light", icon: Sun },
-  { value: "dark", label: "Dark", icon: Moon },
-  { value: "system", label: "System", icon: Monitor },
+/** Each option is labelled under `layout.theme.<value>`. */
+const OPTIONS: { value: ThemePreference; icon: LucideIcon }[] = [
+  { value: "light", icon: Sun },
+  { value: "dark", icon: Moon },
+  { value: "system", icon: Monitor },
 ];
 
 /**
@@ -29,6 +31,7 @@ const OPTIONS: { value: ThemePreference; label: string; icon: LucideIcon }[] = [
  * segmented control so it fits the header as a single 36px icon button.
  */
 export function ThemeToggle({ className }: { className?: string }) {
+  const t = useTranslations("layout.theme");
   const { theme, resolvedTheme, setTheme } = useTheme();
 
   return (
@@ -38,7 +41,7 @@ export function ThemeToggle({ className }: { className?: string }) {
           variant="ghost"
           size="icon"
           className={className}
-          aria-label="Change theme"
+          aria-label={t("change")}
         >
           {/*
            * `resolvedTheme` is null until mounted, because the server cannot
@@ -63,7 +66,7 @@ export function ThemeToggle({ className }: { className?: string }) {
             onSelect={() => setTheme(option.value)}
           >
             <option.icon />
-            {option.label}
+            {t(option.value)}
             {theme === option.value && (
               <Check className="ml-auto size-4 text-foreground" />
             )}
@@ -79,6 +82,7 @@ export function ThemeToggle({ className }: { className?: string }) {
  * a list of rows, and has the width a dropdown was saving.
  */
 export function ThemeMenuRows({ className }: { className?: string }) {
+  const t = useTranslations("layout.theme");
   const { theme, setTheme } = useTheme();
 
   return (
@@ -90,7 +94,7 @@ export function ThemeMenuRows({ className }: { className?: string }) {
           onClick={() => setTheme(option.value)}
           aria-pressed={theme === option.value}
         >
-          {option.label}
+          {t(option.value)}
           {theme === option.value && (
             <Check className="ml-auto size-4 text-foreground" />
           )}

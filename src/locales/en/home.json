@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "badge": "Software developer",
+    "title": "Hi, I'm <brand>{name}</brand>.",
+    "lead": "Software developer portfolio.",
+    "viewProjects": "View projects",
+    "getInTouch": "Get in touch"
+  },
+  "projects": {
+    "title": "Projects",
+    "description": "A selection of things I've built.",
+    "placeholder": "Short description of the project."
+  },
+  "contact": {
+    "title": "Let's work together",
+    "description": "Contact details coming soon.",
+    "github": "Find me on GitHub"
+  }
+}

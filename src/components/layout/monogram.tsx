@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
@@ -9,10 +10,12 @@ import { cn } from "@/lib/utils";
  * only if space runs out.
  */
 export function Monogram({ className }: { className?: string }) {
+  const t = useTranslations("layout");
+
   return (
     <Link
       href="/"
-      aria-label={`${siteConfig.name}, home`}
+      aria-label={`${siteConfig.name}, ${t("header.home")}`}
       className={cn("group flex w-fit items-center gap-3", className)}
     >
       <span className="flex size-9 items-center justify-center rounded-lg bg-brand text-sm font-semibold tracking-display text-brand-foreground transition-transform group-hover:-rotate-3">
@@ -20,7 +23,7 @@ export function Monogram({ className }: { className?: string }) {
       </span>
       <span className="flex flex-col">
         <span className="text-sm leading-5 font-semibold">{siteConfig.name}</span>
-        <span className="text-xs leading-4 text-muted-foreground">{siteConfig.role}</span>
+        <span className="text-xs leading-4 text-muted-foreground">{t("role")}</span>
       </span>
     </Link>
   );

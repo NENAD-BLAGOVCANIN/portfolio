@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "Nenad Blagovcanin - Softverski inženjer",
+    "description": "Portfolio softverskog inženjera."
+  },
+  "role": "Softverski inženjer",
+  "nav": {
+    "work": "Radovi",
+    "about": "O meni",
+    "experience": "Iskustvo",
+    "writing": "Tekstovi"
+  },
+  "header": {
+    "home": "početna",
+    "contact": "Kontaktiraj me",
+    "resume": "Biografija",
+    "available": "Dostupan za saradnju",
+    "openMenu": "Otvori meni",
+    "closeMenu": "Zatvori meni",
+    "primaryNav": "Glavna"
+  },
+  "language": {
+    "change": "Promeni jezik"
+  },
+  "theme": {
+    "change": "Promeni temu",
+    "light": "Svetla",
+    "dark": "Tamna",
+    "system": "Sistemska"
+  },
+  "footer": {
+    "tagline": "Portfolio softverskog inženjera.",
+    "nav": "Podnožje"
+  }
+}
