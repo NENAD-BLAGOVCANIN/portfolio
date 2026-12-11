@@ -10,7 +10,8 @@ import { cn } from "@/lib/utils";
 /**
  * The company's logo on a white tile, as LinkedIn shows them: most logos are
  * drawn for a white ground, so the tile stays white in dark mode too. Shown
- * as supplied - not recoloured or cropped. Without a logo, the initial.
+ * as supplied - not recoloured. A logo that is already a coloured tile
+ * (`logoIsTile`) goes without the white tile. Without a logo, the initial.
  */
 function CompanyMark({
   entry,
@@ -29,7 +30,8 @@ function CompanyMark({
         sizes={compact ? "40px" : "48px"}
         className={cn(
           size,
-          "shrink-0 rounded-lg border bg-white object-contain",
+          "shrink-0 rounded-lg object-contain",
+          !entry.logoIsTile && "border bg-white",
         )}
       />
     );

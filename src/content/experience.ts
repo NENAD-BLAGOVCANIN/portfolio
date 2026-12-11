@@ -1,7 +1,7 @@
 import type { StaticImageData } from "next/image";
 
 import beebucketLogo from "@/assets/logos/beebucket.jpeg";
-import beyondSecurityLogo from "@/assets/logos/beyond-security.jpeg";
+import beyondSecurityLogo from "@/assets/logos/beyond-security.png";
 import empriumLogo from "@/assets/logos/emprium.jpeg";
 import nexyoLogo from "@/assets/logos/nexyo.jpeg";
 import singularityLogo from "@/assets/logos/singularity.jpeg";
@@ -15,6 +15,8 @@ export interface ExperienceEntry {
   companyUrl?: string;
   /** The company's own logo, square and unaltered. Without one, an initial tile shows. */
   logo?: StaticImageData;
+  /** The logo is its own coloured tile, so it skips the white tile and border. */
+  logoIsTile?: boolean;
   role: Localized;
   type: EmploymentType;
   workMode: WorkMode;
@@ -35,6 +37,7 @@ export const experience: ExperienceEntry[] = [
   {
     company: "beyond security Italy S.r.L.",
     logo: beyondSecurityLogo,
+    logoIsTile: true,
     role: { en: "Full Stack Software Developer", "sr-Latn": "Full-stack softverski programer" },
     type: "fullTime",
     workMode: "hybrid",
