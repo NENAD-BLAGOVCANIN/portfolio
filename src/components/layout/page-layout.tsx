@@ -15,7 +15,10 @@ interface PageLayoutProps {
   children: React.ReactNode;
 }
 
-/** The frame of every page other than the home page. */
+/**
+ * The frame of every page other than the home page: a plain title and
+ * subtitle at the top of the content, then the page itself.
+ */
 export function PageLayout({
   eyebrow,
   title,
@@ -26,18 +29,13 @@ export function PageLayout({
   return (
     <SiteShell>
       <main className="flex-1">
-        <div className="border-b bg-muted/40">
-          <Container className={cn("py-14 lg:py-20", prose && "max-w-3xl")}>
-            {eyebrow && (
-              <div className="mb-4 flex flex-wrap items-center gap-2">
-                <Badge variant="secondary">{eyebrow}</Badge>
-              </div>
-            )}
-            <PageHeader title={title} description={description} className="max-w-2xl" />
-          </Container>
-        </div>
-
-        <Container className={cn("py-14 lg:py-20", prose && "max-w-3xl")}>
+        <Container className={cn("py-12 lg:py-16", prose && "max-w-3xl")}>
+          {eyebrow && (
+            <div className="mb-4 flex flex-wrap items-center gap-2">
+              <Badge variant="secondary">{eyebrow}</Badge>
+            </div>
+          )}
+          <PageHeader title={title} description={description} className="mb-10 max-w-2xl lg:mb-12" />
           {children}
         </Container>
       </main>
