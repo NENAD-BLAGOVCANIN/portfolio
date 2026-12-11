@@ -14,7 +14,7 @@ import { getYearsOfExperience } from "@/lib/experience";
 
 /**
  * Written for someone reviewing an application: who, what role, how long,
- * where, and with what - readable in the few seconds before they scroll.
+ * and where - readable in the few seconds before they scroll.
  */
 export async function Hero() {
   const t = await getTranslations("home.hero");
@@ -28,7 +28,7 @@ export async function Hero() {
 
   return (
     <Section size="lg" className="overflow-hidden pt-8 sm:pt-20">
-      <div className="grid items-center gap-6 sm:gap-10 lg:grid-cols-[1fr_auto] lg:gap-12">
+      <div className="grid items-center gap-6 lg:items-stretch sm:gap-10 lg:grid-cols-[1fr_auto] lg:gap-12">
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
           <Badge variant="secondary" className="mb-5">
             {t("badge")}
@@ -87,29 +87,21 @@ export async function Hero() {
               </Button>
             )}
           </div>
-
-          <div className="mt-10 flex flex-col items-center gap-3 border-t pt-6 lg:items-start">
-            <Typography variant="overline">{t("stack")}</Typography>
-            <ul className="flex flex-wrap justify-center gap-1.5 lg:justify-start">
-              {siteConfig.stack.map((tech) => (
-                <li key={tech}>
-                  <Badge variant="outline" className="px-2 py-1 text-sm font-normal">
-                    {tech}
-                  </Badge>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
 
-        {/* On small screens the photo comes first, above the heading. */}
-        <div className="-order-1 mx-auto w-32 overflow-hidden rounded-xl border sm:w-48 lg:order-none lg:w-72">
+        {/*
+         * On small screens the photo comes first, above the heading.
+         * On large screens it is taken out of the flow (absolute), so the row
+         * height comes from the text alone and the card stretches to match it:
+         * top level with the badge, bottom level with the buttons.
+         */}
+        <div className="relative -order-1 mx-auto w-32 overflow-hidden rounded-xl border bg-muted sm:w-48 lg:order-none lg:w-72">
           <Image
             src={portrait}
             alt={t("portraitAlt", { name: siteConfig.name })}
             preload
             sizes="(min-width: 1024px) 288px, 192px"
-            className="block h-auto w-full"
+            className="block h-auto w-full lg:absolute lg:inset-0 lg:h-full lg:object-cover lg:object-top"
           />
         </div>
       </div>
