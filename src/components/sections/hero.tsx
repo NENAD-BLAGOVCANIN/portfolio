@@ -95,12 +95,12 @@ export async function Hero() {
          * height comes from the text alone and the card stretches to match it:
          * top level with the badge, bottom level with the buttons.
          */}
-        <div className="relative -order-1 mx-auto w-32 overflow-hidden rounded-xl border bg-muted sm:w-48 lg:order-none lg:w-72">
+        <div className="relative -order-1 mx-auto w-32 overflow-hidden rounded-xl border bg-muted sm:w-48 lg:order-none lg:w-80 xl:w-[22rem]">
           <Image
             src={portrait}
             alt={t("portraitAlt", { name: siteConfig.name })}
             preload
-            sizes="(min-width: 1024px) 288px, 192px"
+            sizes="(min-width: 1280px) 352px, (min-width: 1024px) 320px, 192px"
             className="block h-auto w-full lg:absolute lg:inset-0 lg:h-full lg:object-cover lg:object-top"
           />
         </div>
