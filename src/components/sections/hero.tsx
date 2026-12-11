@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Briefcase, Globe, Mail, MapPin } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
 import portrait from "@/assets/portrait.webp";
 import { LinkedinIcon } from "@/components/icons/linkedin";
@@ -10,16 +10,18 @@ import { Button } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
 import { Typography } from "@/components/ui/typography";
 import { siteConfig } from "@/config/site";
+import { getYearsOfExperience } from "@/lib/experience";
 
 /**
  * Written for someone reviewing an application: who, what role, how long,
  * where, and with what - readable in the few seconds before they scroll.
  */
-export function Hero() {
-  const t = useTranslations("home.hero");
+export async function Hero() {
+  const t = await getTranslations("home.hero");
+  const years = await getYearsOfExperience();
 
   const facts = [
-    { icon: Briefcase, label: t("experience", { years: siteConfig.yearsOfExperience }) },
+    { icon: Briefcase, label: t("experience", { years }) },
     { icon: MapPin, label: t("location") },
     { icon: Globe, label: t("remote") },
   ];

@@ -8,10 +8,11 @@ export const siteConfig = {
   /** Set to the full profile URL to show the LinkedIn button in the hero. */
   linkedinUrl: null as string | null,
   /**
-   * Whole years since starting at Singularity in 2022. Written down rather than
-   * computed: `new Date()` stops Next 16 prerendering.
+   * When the career started (Singularity, 2022), as YYYY-MM. The hero's
+   * "N+ years of experience" counts whole years from here, so it ticks over on
+   * its own. Set the month if it should flip on the real anniversary.
    */
-  yearsOfExperience: 4,
+  careerStart: "2022-01",
   /** The hero's "Core stack" row, from what recent projects are built with. */
   stack: ["TypeScript", "React", "Next.js", "React Native", "Node.js", "Python", "PostgreSQL", "Docker"],
   initials: "NB",
