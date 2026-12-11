@@ -15,7 +15,7 @@ export default async function ExperiencePage() {
 
   return (
     <PageLayout title={t("title")} description={t("description")}>
-      <ExperienceList entries={experience} className="max-w-4xl" />
+      <ExperienceList entries={experience} className="max-w-4xl border-y-0" />
     </PageLayout>
   );
 }
