@@ -60,9 +60,8 @@ function formatDate(value: string, locale: string): string {
 }
 
 /**
- * Roles as a timeline, the way LinkedIn lists them: dates in a column of their
- * own on wide screens so the eye can run down them, then title, company and
- * what the work was.
+ * Roles as a timeline, the way LinkedIn lists them: logo, title with the
+ * dates at the end of its line, company, and what the work was.
  */
 export function ExperienceList({
   entries,
@@ -87,24 +86,27 @@ export function ExperienceList({
         return (
           <li
             key={`${entry.company}-${entry.start}`}
-            className="grid gap-2 py-6 sm:grid-cols-[10rem_1fr] sm:gap-8 lg:py-8"
+            className="py-6 lg:py-8"
           >
-            <Typography
-              variant="body2"
-              color="secondary"
-              className="tabular-nums"
-            >
-              {dates}
-            </Typography>
-
             <div className="flex gap-4">
               <CompanyMark entry={entry} compact={compact} />
 
               <div className="min-w-0 flex-1 space-y-3">
                 <div>
-                  <Typography as="h3" variant="h5">
-                    {localize(entry.role, locale)}
-                  </Typography>
+                  {/* Dates at the end of the title line; on a narrow
+                      screen they wrap beneath the title instead. */}
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-6">
+                    <Typography as="h3" variant="h5">
+                      {localize(entry.role, locale)}
+                    </Typography>
+                    <Typography
+                      variant="body2"
+                      color="secondary"
+                      className="whitespace-nowrap tabular-nums"
+                    >
+                      {dates}
+                    </Typography>
+                  </div>
                   <Typography variant="body2" color="secondary">
                     {entry.companyUrl ? (
                       <a
