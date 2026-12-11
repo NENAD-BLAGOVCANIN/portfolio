@@ -62,7 +62,7 @@ export function Hero() {
          * blurred brand glow behind it is what holds it in place.
          * On small screens it comes first, above the heading.
          */}
-        <div className="relative -order-1 mx-auto w-44 sm:w-56 lg:order-none lg:w-80 xl:w-96">
+        <div className="relative -order-1 mx-auto w-32 sm:w-40 lg:order-none lg:mr-8 lg:w-52 xl:w-60">
           <div
             aria-hidden
             className="absolute inset-x-[8%] top-[12%] bottom-[18%] rounded-full bg-brand/25 blur-3xl dark:bg-brand/20"
@@ -71,8 +71,8 @@ export function Hero() {
             src={portrait}
             alt={t("portraitAlt", { name: siteConfig.name })}
             preload
-            sizes="(min-width: 1280px) 384px, (min-width: 1024px) 320px, 224px"
-            className="relative h-auto w-full"
+            sizes="(min-width: 1280px) 240px, (min-width: 1024px) 208px, 160px"
+            className="relative mx-auto h-auto max-h-[50svh] w-auto"
           />
         </div>
       </div>
