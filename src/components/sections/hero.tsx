@@ -67,7 +67,7 @@ export async function Hero() {
               element through and drops the icon props. */}
           <div className="mt-8 flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row">
             <Button size="lg" asChild>
-              <Link href="/#work">
+              <Link href="/projects">
                 {t("viewProjects")}
                 <ArrowRight />
               </Link>

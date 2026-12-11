@@ -1,0 +1,18 @@
+{
+  "present": "Present",
+  "type": {
+    "fullTime": "Full-time",
+    "partTime": "Part-time",
+    "freelance": "Freelance",
+    "contract": "Contract"
+  },
+  "page": {
+    "title": "Experience",
+    "description": "The roles I've held, newest first, and what I did in each."
+  },
+  "workMode": {
+    "onSite": "On-site",
+    "hybrid": "Hybrid",
+    "remote": "Remote"
+  }
+}

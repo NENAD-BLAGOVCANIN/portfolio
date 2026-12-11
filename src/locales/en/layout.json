@@ -5,10 +5,9 @@
   },
   "role": "Software Developer",
   "nav": {
-    "work": "Work",
-    "about": "About",
     "experience": "Experience",
-    "writing": "Writing"
+    "projects": "Projects",
+    "about": "About"
   },
   "header": {
     "home": "home",

@@ -12,10 +12,19 @@
     "linkedin": "LinkedIn",
     "portraitAlt": "Portret: {name}"
   },
+  "experience": {
+    "title": "Iskustvo",
+    "description": "Gde sam radio u poslednje vreme.",
+    "seeAll": "Pogledaj celo iskustvo"
+  },
   "projects": {
     "title": "Projekti",
-    "description": "Izbor stvari koje sam napravio.",
-    "placeholder": "Kratak opis projekta."
+    "description": "Nekoliko interfejsa koje sam dizajnirao i razvio.",
+    "seeAll": "Pogledaj sve projekte"
+  },
+  "about": {
+    "title": "O meni",
+    "body": "Ovde će biti nekoliko reči o tome kako radim i šta tražim."
   },
   "contact": {
     "title": "Hajde da sarađujemo",

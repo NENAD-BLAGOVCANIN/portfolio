@@ -45,6 +45,9 @@ To add a language: add it to `src/i18n/config.ts` and copy `src/locales/en/` to 
 | `src/app/` | Routes, root layout, global CSS and tokens |
 | `src/components/ui/` | Design system: `Typography`, `Button`, `Section`, `Container`, `FeatureCard`, `IconTile`, form fields, etc. |
 | `src/components/layout/` | Header, footer, theme toggle, `SiteShell`, `PageLayout` |
+| `src/app/experience/`, `src/app/projects/` | Full Experience and Projects pages |
+| `src/content/` | Experience entries and projects (data, both languages side by side) |
+| `src/assets/projects/` | Project screenshots, 1200 x 710 |
 | `src/components/sections/` | Home page sections |
 | `src/components/icons/` | Brand icons Lucide doesn't ship |
 | `src/i18n/` | Locales, cookie / Accept-Language negotiation |

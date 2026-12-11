@@ -1,33 +1,19 @@
-import { Code, FolderGit2, Layers } from "lucide-react";
 import { useTranslations } from "next-intl";
 
-import { FeatureCard } from "@/components/ui/feature-card";
+import { ProjectGrid } from "@/components/projects/project-card";
+import { SeeAllLink } from "@/components/sections/see-all-link";
 import { Section, SectionHeader } from "@/components/ui/section";
+import { projects } from "@/content/projects";
 
-// Placeholder data: replace with real projects.
-const projects = [
-  { title: "Project one", icon: FolderGit2, tone: "brand" },
-  { title: "Project two", icon: Code, tone: "blue" },
-  { title: "Project three", icon: Layers, tone: "purple" },
-] as const;
-
+/** The home page's featured projects; everything is on /projects. */
 export function Projects() {
   const t = useTranslations("home.projects");
 
   return (
-    <Section id="work" background="muted">
+    <Section id="projects">
       <SectionHeader title={t("title")} description={t("description")} />
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {projects.map((project) => (
-          <FeatureCard
-            key={project.title}
-            icon={project.icon}
-            tone={project.tone}
-            title={project.title}
-            description={t("placeholder")}
-          />
-        ))}
-      </div>
+      <ProjectGrid projects={projects.filter((project) => project.featured).slice(0, 3)} />
+      <SeeAllLink href="/projects">{t("seeAll")}</SeeAllLink>
     </Section>
   );
 }

@@ -1,0 +1,18 @@
+{
+  "present": "Danas",
+  "type": {
+    "fullTime": "Puno radno vreme",
+    "partTime": "Pola radnog vremena",
+    "freelance": "Freelance",
+    "contract": "Ugovor"
+  },
+  "page": {
+    "title": "Iskustvo",
+    "description": "Pozicije na kojima sam radio, od najnovije, i šta sam radio na svakoj."
+  },
+  "workMode": {
+    "onSite": "U kancelariji",
+    "hybrid": "Hibridno",
+    "remote": "Rad na daljinu"
+  }
+}

@@ -1,5 +1,7 @@
+import experience from "./experience.json";
 import home from "./home.json";
 import layout from "./layout.json";
+import projects from "./projects.json";
 
 /**
  * Every English string on the site, one namespace per page or feature.
@@ -9,7 +11,7 @@ import layout from "./layout.json";
  * a key added here and forgotten elsewhere is a type error rather than a blank
  * on the page.
  */
-const messages = { home, layout };
+const messages = { experience, home, layout, projects };
 
 export type Messages = typeof messages;
 

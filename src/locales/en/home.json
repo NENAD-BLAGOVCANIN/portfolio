@@ -12,10 +12,19 @@
     "linkedin": "LinkedIn",
     "portraitAlt": "Portrait of {name}"
   },
+  "experience": {
+    "title": "Experience",
+    "description": "Where I've worked most recently.",
+    "seeAll": "See all experience"
+  },
   "projects": {
     "title": "Projects",
-    "description": "A selection of things I've built.",
-    "placeholder": "Short description of the project."
+    "description": "A few interfaces I've designed and built.",
+    "seeAll": "See all projects"
+  },
+  "about": {
+    "title": "About me",
+    "body": "A few words about how I work and what I'm looking for will go here."
   },
   "contact": {
     "title": "Let's work together",
