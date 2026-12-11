@@ -2,7 +2,7 @@
   "hero": {
     "badge": "Full-stack softverski inženjer",
     "title": "Zdravo, ja sam <brand>{name}</brand>.",
-    "lead": "Razvijam web i mobilne aplikacije od početka do kraja, od baze podataka i API-ja do interfejsa koji ljudi koriste. Od 2022. radim za softversku kompaniju, klijente kao freelancer i na sopstvenim startapima.",
+    "lead": "Razvijam web i mobilne aplikacije od početka do kraja, od baze podataka i API-ja do interfejsa koji ljudi koriste. Od 2022. radim za softverske kompanije, klijente kao freelancer i na sopstvenim startapima.",
     "experience": "{years}+ godine iskustva",
     "location": "Istočno Sarajevo, Bosna i Hercegovina",
     "remote": "Otvoren za rad na daljinu",
