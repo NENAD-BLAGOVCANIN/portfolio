@@ -1,16 +1,17 @@
+import { SiteShell } from "@/components/layout/site-shell";
 import { Contact } from "@/components/sections/contact";
 import { Hero } from "@/components/sections/hero";
 import { Projects } from "@/components/sections/projects";
-import { Separator } from "@/components/ui/separator";
 
+/* Sections alternate plain / muted down the page, closing on the brand band. */
 export default function Home() {
   return (
-    <main className="mx-auto w-full max-w-5xl flex-1 px-6">
-      <Hero />
-      <Separator />
-      <Projects />
-      <Separator />
-      <Contact />
-    </main>
+    <SiteShell>
+      <main className="flex-1">
+        <Hero />
+        <Projects />
+        <Contact />
+      </main>
+    </SiteShell>
   );
 }

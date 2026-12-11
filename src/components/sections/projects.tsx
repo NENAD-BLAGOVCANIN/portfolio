@@ -1,39 +1,30 @@
-import { Badge } from "@/components/ui/badge";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
+import { Code, FolderGit2, Layers } from "lucide-react";
+
+import { FeatureCard } from "@/components/ui/feature-card";
+import { Section, SectionHeader } from "@/components/ui/section";
 
 // Placeholder data: replace with real projects.
 const projects = [
-  { title: "Project one", description: "Short description.", tags: ["Next.js"] },
-  { title: "Project two", description: "Short description.", tags: ["TypeScript"] },
-];
+  { title: "Project one", description: "Short description of the project.", icon: FolderGit2, tone: "brand" },
+  { title: "Project two", description: "Short description of the project.", icon: Code, tone: "blue" },
+  { title: "Project three", description: "Short description of the project.", icon: Layers, tone: "purple" },
+] as const;
 
 export function Projects() {
   return (
-    <section id="projects" className="py-16">
-      <h2 className="text-2xl font-semibold tracking-tight">Projects</h2>
-      <div className="mt-6 grid gap-4 sm:grid-cols-2">
+    <Section id="projects" background="muted">
+      <SectionHeader title="Projects" description="A selection of things I've built." />
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((project) => (
-          <Card key={project.title}>
-            <CardHeader>
-              <CardTitle>{project.title}</CardTitle>
-              <CardDescription>{project.description}</CardDescription>
-            </CardHeader>
-            <CardContent className="flex gap-2">
-              {project.tags.map((tag) => (
-                <Badge key={tag} variant="secondary">
-                  {tag}
-                </Badge>
-              ))}
-            </CardContent>
-          </Card>
+          <FeatureCard
+            key={project.title}
+            icon={project.icon}
+            tone={project.tone}
+            title={project.title}
+            description={project.description}
+          />
         ))}
       </div>
-    </section>
+    </Section>
   );
 }
