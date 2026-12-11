@@ -17,10 +17,7 @@ import {
 import { NavLink } from "@/components/layout/nav-link";
 import { ThemeMenuRows, ThemeToggle } from "@/components/layout/theme-toggle";
 import { siteConfig } from "@/config/site";
-import { useActiveSection } from "@/hooks/use-active-section";
 import { cn } from "@/lib/utils";
-
-const SECTION_IDS = siteConfig.nav.flatMap((link) => (link.section ? [link.section] : []));
 
 /**
  * Section links on the left; language, theme and Contact on the right. Below
@@ -32,7 +29,6 @@ export function Header({ className }: { className?: string }) {
   const pathname = usePathname();
   const [isScrolled, setIsScrolled] = React.useState(false);
   const [isMenuOpen, setIsMenuOpen] = React.useState(false);
-  const activeSection = useActiveSection(SECTION_IDS);
 
   React.useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 10);
@@ -42,8 +38,9 @@ export function Header({ className }: { className?: string }) {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // "/" would prefix-match every path, so Home only lights up on itself.
   const isActive = (link: (typeof siteConfig.nav)[number]) =>
-    link.section ? pathname === "/" && activeSection === link.section : pathname.startsWith(link.href);
+    link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
 
   const close = () => setIsMenuOpen(false);
 

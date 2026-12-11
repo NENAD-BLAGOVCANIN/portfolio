@@ -23,14 +23,11 @@ export const siteConfig = {
   availability: { available: true },
   /** Mock: drop a real file at public/resume.pdf. */
   resumeUrl: "/resume.pdf",
-  /**
-   * `section` is the id a link scrolls to on the home page, which is how the
-   * header knows which link to highlight; links to pages match on the path.
-   */
+  /** Every link is a page; labels are under `layout.nav.<key>`. */
   nav: [
-    { key: "experience", href: "/experience", section: null },
-    { key: "projects", href: "/projects", section: null },
-    { key: "about", href: "/#about", section: "about" },
+    { key: "home", href: "/" },
+    { key: "experience", href: "/experience" },
+    { key: "projects", href: "/projects" },
   ],
   contactHref: "/#contact",
   socials: [

@@ -5,9 +5,9 @@
   },
   "role": "Softverski inženjer",
   "nav": {
+    "home": "Početna",
     "experience": "Iskustvo",
-    "projects": "Projekti",
-    "about": "O meni"
+    "projects": "Projekti"
   },
   "header": {
     "home": "početna",
