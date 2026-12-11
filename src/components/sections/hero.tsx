@@ -90,10 +90,10 @@ export async function Hero() {
 
           <div className="mt-10 flex flex-col items-center gap-3 border-t pt-6 lg:items-start">
             <Typography variant="overline">{t("stack")}</Typography>
-            <ul className="flex flex-wrap justify-center gap-2 lg:justify-start">
+            <ul className="flex flex-wrap justify-center gap-1.5 lg:justify-start">
               {siteConfig.stack.map((tech) => (
                 <li key={tech}>
-                  <Badge variant="outline" className="px-2.5 py-1 text-sm font-normal">
+                  <Badge variant="outline" className="px-2 py-1 text-sm font-normal">
                     {tech}
                   </Badge>
                 </li>
@@ -103,12 +103,12 @@ export async function Hero() {
         </div>
 
         {/* On small screens the photo comes first, above the heading. */}
-        <div className="-order-1 mx-auto w-32 overflow-hidden rounded-xl border sm:w-40 lg:order-none lg:w-52 xl:w-56">
+        <div className="-order-1 mx-auto w-32 overflow-hidden rounded-xl border sm:w-48 lg:order-none lg:w-72">
           <Image
             src={portrait}
             alt={t("portraitAlt", { name: siteConfig.name })}
             preload
-            sizes="(min-width: 1280px) 224px, (min-width: 1024px) 208px, 160px"
+            sizes="(min-width: 1024px) 288px, 192px"
             className="block h-auto w-full"
           />
         </div>
