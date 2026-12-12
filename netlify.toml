@@ -1,3 +1,9 @@
 [build]
   command = "npm run build"
   publish = ".next"
+
+[build.environment]
+  # CONTACT_EMAIL is the public address already shown on the site (mailto
+  # link in src/config/site.ts), so it is not a secret. The Resend API key
+  # stays scanned.
+  SECRETS_SCAN_OMIT_KEYS = "CONTACT_EMAIL"
