@@ -24,8 +24,8 @@ export function HomeSection({
       <Container>
         {/* The hairline is on this inner box so it spans the content, not the gutter. */}
         <div className="border-t py-14 lg:py-16">
-          <div className="mb-8 flex items-baseline justify-between gap-4">
-            <Typography variant="h3" as="h2">
+          <div className="mb-6 flex items-baseline justify-between gap-4">
+            <Typography variant="h2">
               {title}
             </Typography>
             {seeAll && (
