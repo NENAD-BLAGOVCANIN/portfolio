@@ -1,3 +1,4 @@
+import about from "./about.json";
 import experience from "./experience.json";
 import home from "./home.json";
 import layout from "./layout.json";
@@ -11,7 +12,7 @@ import projects from "./projects.json";
  * a key added here and forgotten elsewhere is a type error rather than a blank
  * on the page.
  */
-const messages = { experience, home, layout, projects };
+const messages = { about, experience, home, layout, projects };
 
 export type Messages = typeof messages;
 

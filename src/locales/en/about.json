@@ -1,0 +1,29 @@
+{
+  "page": {
+    "title": "About",
+    "description": "A bit more about me, how I work and what I'm looking for."
+  },
+  "sections": {
+    "story": "Background",
+    "facts": "At a glance",
+    "principles": "How I work",
+    "skills": "Toolbox",
+    "education": "Education",
+    "interests": "Outside of work"
+  },
+  "facts": {
+    "location": "Based in",
+    "experience": "Experience",
+    "experienceValue": "{years}+ years",
+    "focus": "Focus",
+    "workStyle": "Works",
+    "languages": "Languages",
+    "availability": "Status"
+  },
+  "cta": {
+    "title": "Let's talk",
+    "body": "If you're hiring or building something interesting, I'd like to hear about it.",
+    "email": "Email me",
+    "linkedin": "LinkedIn"
+  }
+}

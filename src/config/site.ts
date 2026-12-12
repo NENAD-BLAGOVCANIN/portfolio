@@ -29,6 +29,7 @@ export const siteConfig = {
   /** Every link is a page; labels are under `layout.nav.<key>`. */
   nav: [
     { key: "home", href: "/" },
+    { key: "about", href: "/about" },
     { key: "experience", href: "/experience" },
     { key: "projects", href: "/projects" },
   ],

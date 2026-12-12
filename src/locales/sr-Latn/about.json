@@ -1,0 +1,29 @@
+{
+  "page": {
+    "title": "O meni",
+    "description": "Malo više o meni, o tome kako radim i šta tražim."
+  },
+  "sections": {
+    "story": "Ukratko",
+    "facts": "Na prvi pogled",
+    "principles": "Kako radim",
+    "skills": "Alati",
+    "education": "Obrazovanje",
+    "interests": "Van posla"
+  },
+  "facts": {
+    "location": "Lokacija",
+    "experience": "Iskustvo",
+    "experienceValue": "{years}+ godina",
+    "focus": "Fokus",
+    "workStyle": "Način rada",
+    "languages": "Jezici",
+    "availability": "Status"
+  },
+  "cta": {
+    "title": "Hajde da razgovaramo",
+    "body": "Ako zapošljavate ili gradite nešto zanimljivo, rado ću čuti više.",
+    "email": "Pošalji mejl",
+    "linkedin": "LinkedIn"
+  }
+}
