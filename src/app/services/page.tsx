@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ArrowRight, Check, Globe, LayoutDashboard, Smartphone, Wrench, type LucideIcon } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 
 import { PageLayout } from "@/components/layout/page-layout";
 import { PageSection } from "@/components/layout/page-section";
-import { Button } from "@/components/ui/button";
+import { ContactButton } from "@/components/contact/contact-dialog";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { Typography } from "@/components/ui/typography";
@@ -80,12 +79,10 @@ export default async function ServicesPage() {
                         {t("timeline")}: {localize(service.timeline, locale)}
                       </Typography>
                     </div>
-                    <Button variant="secondary" asChild>
-                      <Link href={`/contact?service=${service.id}`} className="group">
-                        {t("start")}
-                        <ArrowRight className="transition-transform group-hover:translate-x-0.5" />
-                      </Link>
-                    </Button>
+                    <ContactButton variant="secondary" service={service.id} className="group">
+                      {t("start")}
+                      <ArrowRight className="transition-transform group-hover:translate-x-0.5" />
+                    </ContactButton>
                   </CardFooter>
                 </Card>
               );
@@ -138,12 +135,10 @@ export default async function ServicesPage() {
           <CardDescription className="max-w-2xl">{t("cta.body")}</CardDescription>
         </CardHeader>
         <CardFooter>
-          <Button variant="primary" asChild>
-            <Link href="/contact" className="group">
-              {t("cta.button")}
-              <ArrowRight className="transition-transform group-hover:translate-x-0.5" />
-            </Link>
-          </Button>
+          <ContactButton variant="primary" className="group">
+            {t("cta.button")}
+            <ArrowRight className="transition-transform group-hover:translate-x-0.5" />
+          </ContactButton>
         </CardFooter>
       </Card>
     </PageLayout>

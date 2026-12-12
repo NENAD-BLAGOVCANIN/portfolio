@@ -1,7 +1,6 @@
 "use client";
 
 import * as React from "react";
-import { useSearchParams } from "next/navigation";
 import { AlertCircle, CheckCircle2, Send } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 
@@ -78,18 +77,14 @@ function Choices<T extends string>({
 
 /**
  * Posts to `app/api/contact`, which emails it. Says it was sent only once the
- * server has accepted it. `?service=<id>` from the Services page preselects
- * the project type.
+ * server has accepted it. Lives in the contact dialog; `initialService`
+ * comes from the button that opened it.
  */
-function ContactFormFields() {
+export function ContactForm({ initialService = "" }: { initialService?: ProjectType | "" }) {
   const t = useTranslations("contact.form");
   const locale = useLocale();
-  const params = useSearchParams();
 
-  const initial = params.get("service") ?? "";
-  const [projectType, setProjectType] = React.useState<ProjectType | "">(
-    (PROJECT_TYPES as string[]).includes(initial) ? (initial as ProjectType) : "",
-  );
+  const [projectType, setProjectType] = React.useState<ProjectType | "">(initialService);
   const [budget, setBudget] = React.useState<Budget | "">("");
   const [timeline, setTimeline] = React.useState<Timeline | "">("");
   const [state, setState] = React.useState<State>({ status: "editing" });
@@ -139,7 +134,7 @@ function ContactFormFields() {
 
   if (state.status === "sent") {
     return (
-      <div className="flex flex-col items-center py-16 text-center" role="status">
+      <div className="flex flex-col items-center py-12 text-center" role="status">
         <CheckCircle2 className="size-10" strokeWidth={1.5} />
         <Typography variant="h4" className="mt-4">
           {t("sent.title")}
@@ -152,7 +147,7 @@ function ContactFormFields() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="space-y-7">
+    <form onSubmit={onSubmit} className="space-y-6">
       <div className="grid gap-5 sm:grid-cols-2">
         <div className="space-y-2">
           <Label htmlFor="name">{t("name")}</Label>
@@ -231,14 +226,5 @@ function ContactFormFields() {
         </Button>
       </div>
     </form>
-  );
-}
-
-/** `useSearchParams` needs a Suspense boundary to prerender the page. */
-export function ContactForm() {
-  return (
-    <React.Suspense>
-      <ContactFormFields />
-    </React.Suspense>
   );
 }

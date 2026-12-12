@@ -3,17 +3,6 @@
     "title": "Contact",
     "description": "Tell me about your project. I reply to every message within one business day."
   },
-  "aside": {
-    "title": "Other ways to reach me",
-    "email": "Email",
-    "linkedin": "LinkedIn",
-    "response": "Response time",
-    "responseValue": "Within one business day",
-    "location": "Based in",
-    "locationValue": "Sarajevo, BiH (CET), working remotely worldwide",
-    "next": "What happens next",
-    "nextBody": "I'll read your message, ask anything I need to know, and suggest a short call. If it's not a good fit, I'll say so and point you somewhere better."
-  },
   "form": {
     "name": "Name",
     "email": "Email",
@@ -53,5 +42,8 @@
       "unavailable": "The message couldn't be sent right now."
     },
     "writeToMe": "You can also email me at <link>{email}</link>."
+  },
+  "dialog": {
+    "orEmail": "You can also email me at <link>{email}</link>."
   }
 }

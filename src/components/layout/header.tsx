@@ -1,11 +1,11 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 
+import { ContactButton } from "@/components/contact/contact-dialog";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { MenuRow } from "@/components/ui/menu-row";
@@ -88,11 +88,7 @@ export function Header({ className }: { className?: string }) {
             <LanguageSwitcher className="hidden lg:inline-flex" />
             <ThemeToggle className="hidden lg:inline-flex" />
 
-            <Button asChild className="hidden md:inline-flex">
-              <Link href={siteConfig.contactHref}>
-                {t("header.contact")}
-              </Link>
-            </Button>
+            <ContactButton className="hidden md:inline-flex">{t("header.contact")}</ContactButton>
 
             <Button
               variant="ghost"
@@ -120,11 +116,9 @@ export function Header({ className }: { className?: string }) {
 
             <Separator className="my-4" />
 
-            <Button asChild className="w-full">
-              <Link href={siteConfig.contactHref} onClick={close}>
-                {t("header.contact")}
-              </Link>
-            </Button>
+            <ContactButton className="w-full" onClick={close}>
+              {t("header.contact")}
+            </ContactButton>
 
             <Separator className="my-4" />
 

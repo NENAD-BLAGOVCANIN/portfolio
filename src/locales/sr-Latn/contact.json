@@ -3,17 +3,6 @@
     "title": "Kontakt",
     "description": "Opišite mi svoj projekat. Na svaku poruku odgovaram u roku od jednog radnog dana."
   },
-  "aside": {
-    "title": "Drugi načini kontakta",
-    "email": "Mejl",
-    "linkedin": "LinkedIn",
-    "response": "Vreme odgovora",
-    "responseValue": "U roku od jednog radnog dana",
-    "location": "Lokacija",
-    "locationValue": "Sarajevo, BiH (CET), radim na daljinu sa celim svetom",
-    "next": "Šta sledi",
-    "nextBody": "Pročitaću vašu poruku, pitati sve što treba da znam i predložiti kratak razgovor. Ako nismo dobar spoj, reći ću vam to i uputiti vas na bolje rešenje."
-  },
   "form": {
     "name": "Ime",
     "email": "Mejl",
@@ -53,5 +42,8 @@
       "unavailable": "Poruku trenutno nije moguće poslati."
     },
     "writeToMe": "Možete mi pisati i na <link>{email}</link>."
+  },
+  "dialog": {
+    "orEmail": "Možete mi pisati i na <link>{email}</link>."
   }
 }

@@ -34,8 +34,6 @@ export const siteConfig = {
     { key: "projects", href: "/projects" },
     { key: "services", href: "/services" },
   ],
-  /** Where "Contact Me" goes: the contact form. */
-  contactHref: "/contact",
   socials: [
     { label: "GitHub", href: "https://github.com/NENAD-BLAGOVCANIN", icon: GithubIcon },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/nenad-blagovcanin/", icon: LinkedinIcon },
