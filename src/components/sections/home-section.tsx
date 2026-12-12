@@ -7,6 +7,12 @@ import { Typography } from "@/components/ui/typography";
 /**
  * A home-page section: a hairline above, the title on the left edge every
  * section shares, and the way through to the full page on the right.
+ *
+ * Spacing steps up with each level of grouping, so each gap says which
+ * things belong together:
+ *   between items        48px (the lists' own rows)
+ *   header -> content    48px / 64px lg
+ *   section padding      64px / 96px lg
  */
 export function HomeSection({
   id,
@@ -23,9 +29,9 @@ export function HomeSection({
     <section id={id} className="scroll-mt-24">
       <Container>
         {/* The hairline is on this inner box so it spans the content, not the gutter. */}
-        <div className="border-t py-14 lg:py-16">
-          <div className="mb-8 flex items-center justify-between gap-4">
-            <Typography variant="h3" as="h2">
+        <div className="border-t py-16 lg:py-24">
+          <div className="mb-12 flex items-baseline justify-between gap-4 lg:mb-16">
+            <Typography variant="h2">
               {title}
             </Typography>
             {seeAll && (
