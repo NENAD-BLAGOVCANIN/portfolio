@@ -65,14 +65,12 @@
   --primary: oklch(0.23 0.005 285.823);
   --primary-foreground: oklch(0.985 0 0);
   /*
-   * The identity colour, set dark enough that white type on it clears WCAG AA.
-   * The original 0.68 lightness put every call to action and the whole CTA
-   * band at 2.6:1 - legible to some, unreadable to others.
-   *
-   * Change the hue (152) here and under `.dark` to re-colour the site.
+   * The identity colour: neutral, the same near-black as `--primary`, so the
+   * site reads black on white. Give it a chroma and hue here and under
+   * `.dark` to re-colour the site.
    */
-  --brand: oklch(0.55 0.15 152);
-  --brand-foreground: oklch(1 0 0);
+  --brand: oklch(0.23 0.005 285.823);
+  --brand-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.967 0.001 286.375);
   --secondary-foreground: oklch(0.21 0.006 285.885);
   --muted: oklch(0.967 0.001 286.375);
@@ -103,13 +101,10 @@
   --primary: oklch(0.92 0.004 286.32);
   --primary-foreground: oklch(0.21 0.006 285.885);
   /*
-   * Dark mode inverts which end carries the contrast: the fill lifts off the
-   * dark background, and the type on it goes near-black rather than white.
-   * A saturated colour light enough to read on a dark page cannot also hold
-   * white type.
+   * Dark mode inverts it: a near-white fill with near-black type on it.
    */
-  --brand: oklch(0.72 0.17 152);
-  --brand-foreground: oklch(0.18 0.04 152);
+  --brand: oklch(0.92 0.004 286.32);
+  --brand-foreground: oklch(0.21 0.006 285.885);
   --secondary: oklch(0.274 0.006 286.033);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.274 0.006 286.033);
