@@ -30,7 +30,8 @@
     "github": "Find me on GitHub"
   },
   "stack": {
-    "title": "Tech stack",
-    "seeAll": "See full stack"
+    "title": "My tech stack",
+    "seeAll": "See full stack",
+    "count": "{tools} tools across {areas} areas, from the database to the App Store."
   }
 }

@@ -30,7 +30,8 @@
     "github": "Pronađi me na GitHub-u"
   },
   "stack": {
-    "title": "Tehnologije",
-    "seeAll": "Pogledaj sve tehnologije"
+    "title": "Moje tehnologije",
+    "seeAll": "Pogledaj sve tehnologije",
+    "count": "{tools} alata u {areas} oblasti, od baze podataka do App Store-a."
   }
 }

@@ -16,6 +16,8 @@ export type StackLevel = "daily" | "shipped";
 export interface StackItem {
   name: string;
   level: StackLevel;
+  /** A Simple Icons slug, for the logo. Tools without one show their name only. */
+  icon?: string;
   /** Shown in the home page's core row, in this order. */
   core?: boolean;
 }
@@ -26,8 +28,70 @@ export interface StackGroup {
   items: StackItem[];
 }
 
-const daily = (name: string, core = false): StackItem => ({ name, level: "daily", core });
-const shipped = (name: string): StackItem => ({ name, level: "shipped" });
+/** Simple Icons slugs by tool name; see https://simpleicons.org. */
+const ICONS: Record<string, string> = {
+  "TypeScript": "typescript",
+  "JavaScript": "javascript",
+  "Python": "python",
+  "HTML & CSS": "html5",
+  "Bash": "gnubash",
+  "PHP": "php",
+  "React": "react",
+  "Next.js": "nextdotjs",
+  "Vite": "vite",
+  "Tailwind CSS": "tailwindcss",
+  "shadcn/ui": "shadcnui",
+  "TanStack Query": "reactquery",
+  "React Hook Form": "reacthookform",
+  "Zod": "zod",
+  "React Router": "reactrouter",
+  "i18next": "i18next",
+  "Radix UI": "radixui",
+  "Material UI": "mui",
+  "Google Maps": "googlemaps",
+  "Angular": "angular",
+  "React Native": "react",
+  "Expo": "expo",
+  "Expo Router": "expo",
+  "EAS Build": "expo",
+  "Electron": "electron",
+  "Node.js": "nodedotjs",
+  "Express": "express",
+  "FastAPI": "fastapi",
+  "Pydantic": "pydantic",
+  "SQLAlchemy": "sqlalchemy",
+  "Prisma": "prisma",
+  "OpenAPI": "openapiinitiative",
+  "Django": "django",
+  "Django REST Framework": "django",
+  "Celery": "celery",
+  "Socket.io": "socketdotio",
+  "Laravel": "laravel",
+  "PostgreSQL": "postgresql",
+  "S3 / MinIO": "minio",
+  "Redis": "redis",
+  "Claude API": "claude",
+  "JWT": "jsonwebtokens",
+  "Docker": "docker",
+  "Docker Compose": "docker",
+  "nginx": "nginx",
+  "GitHub Actions": "githubactions",
+  "Linux servers": "linux",
+  "Let's Encrypt": "letsencrypt",
+  "Netlify": "netlify",
+  "Resend": "resend",
+  "Sentry": "sentry",
+  "Vitest": "vitest",
+  "pytest": "pytest",
+  "ESLint": "eslint",
+  "Prettier": "prettier",
+  "Ruff": "ruff",
+  "Jest": "jest",
+  "Figma": "figma",
+};
+
+const daily = (name: string, core = false): StackItem => ({ name, level: "daily", core, icon: ICONS[name] });
+const shipped = (name: string): StackItem => ({ name, level: "shipped", icon: ICONS[name] });
 
 export const stack: StackGroup[] = [
   {
@@ -156,5 +220,20 @@ export const stack: StackGroup[] = [
   },
 ];
 
-/** The home page's short row: every `core` item, in list order. */
-export const coreStack: string[] = stack.flatMap((group) => group.items.filter((item) => item.core).map((item) => item.name));
+/** The home page's tiles: every `core` item, in list order, with its group. */
+export const coreStack: (StackItem & { group: Localized })[] = stack.flatMap((group) =>
+  group.items.filter((item) => item.core).map((item) => ({ ...item, group: group.label })),
+);
+
+/** Everything else that has a logo, once per logo, for the home page's moving rows. */
+export const logoStack: StackItem[] = (() => {
+  const seen = new Set(coreStack.map((item) => item.icon));
+  return stack
+    .flatMap((group) => group.items)
+    .filter((item) => item.icon && !seen.has(item.icon) && seen.add(item.icon));
+})();
+
+export const stackCount = {
+  tools: stack.reduce((sum, group) => sum + group.items.length, 0),
+  areas: stack.length,
+};
