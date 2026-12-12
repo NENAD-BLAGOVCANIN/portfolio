@@ -3,7 +3,7 @@ import { Hammer, Mail, NotebookPen, Sparkles, Users, type LucideIcon } from "luc
 import { getLocale, getTranslations } from "next-intl/server";
 
 import { LinkedinIcon } from "@/components/icons/linkedin";
-import { AboutSection } from "@/components/about/about-section";
+import { PageSection } from "@/components/layout/page-section";
 import { PageLayout } from "@/components/layout/page-layout";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -48,7 +48,7 @@ export default async function AboutPage() {
   return (
     <PageLayout title={t("page.title")} description={t("page.description")}>
       <div className="divide-y border-y">
-        <AboutSection title={t("sections.story")}>
+        <PageSection title={t("sections.story")}>
           <div className="max-w-2xl space-y-4">
             {story.map((paragraph, i) => (
               <Typography key={i} variant="body1" color="secondary" className="text-pretty">
@@ -56,9 +56,9 @@ export default async function AboutPage() {
               </Typography>
             ))}
           </div>
-        </AboutSection>
+        </PageSection>
 
-        <AboutSection title={t("sections.facts")}>
+        <PageSection title={t("sections.facts")}>
           <Card className="gap-0 py-0">
             <dl className="divide-y">
               {facts.map((fact) => (
@@ -71,9 +71,9 @@ export default async function AboutPage() {
               ))}
             </dl>
           </Card>
-        </AboutSection>
+        </PageSection>
 
-        <AboutSection title={t("sections.principles")}>
+        <PageSection title={t("sections.principles")}>
           <div className="grid gap-3 sm:grid-cols-2">
             {principles.map((principle) => {
               const Icon = principleIcons[principle.icon];
@@ -92,9 +92,9 @@ export default async function AboutPage() {
               );
             })}
           </div>
-        </AboutSection>
+        </PageSection>
 
-        <AboutSection title={t("sections.skills")}>
+        <PageSection title={t("sections.skills")}>
           <dl className="space-y-4">
             {skillGroups.map((group) => (
               <div key={group.label.en} className="grid gap-2 sm:grid-cols-[7.5rem_1fr] sm:gap-4">
@@ -109,9 +109,9 @@ export default async function AboutPage() {
               </div>
             ))}
           </dl>
-        </AboutSection>
+        </PageSection>
 
-        <AboutSection title={t("sections.education")}>
+        <PageSection title={t("sections.education")}>
           <ul className="space-y-4">
             {education.map((entry) => (
               <li key={entry.period} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
@@ -127,9 +127,9 @@ export default async function AboutPage() {
               </li>
             ))}
           </ul>
-        </AboutSection>
+        </PageSection>
 
-        <AboutSection title={t("sections.interests")}>
+        <PageSection title={t("sections.interests")}>
           <ul className="flex flex-wrap gap-1.5">
             {interests.map((interest) => (
               <li key={interest.en}>
@@ -139,7 +139,7 @@ export default async function AboutPage() {
               </li>
             ))}
           </ul>
-        </AboutSection>
+        </PageSection>
       </div>
 
       <Card className="mt-12 shadow-none">

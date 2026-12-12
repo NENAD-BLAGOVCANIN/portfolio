@@ -4,10 +4,11 @@ import { Typography } from "@/components/ui/typography";
 import { cn } from "@/lib/utils";
 
 /**
- * A section of the About page: a heading, then its content below. The heading
- * is `h3`, one step under the page's own title on the type scale.
+ * A section of a `PageLayout` page (About, case studies): a heading, then its
+ * content below. The heading is `h3`, one step under the page's own title on
+ * the type scale.
  */
-export function AboutSection({
+export function PageSection({
   title,
   className,
   children,
