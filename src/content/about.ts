@@ -26,7 +26,7 @@ export type FactKey = "location" | "experience" | "focus" | "workStyle" | "langu
 
 /** "At a glance": one value per row. `experience` is filled in from the career start date. */
 export const facts: { key: FactKey; value?: Localized }[] = [
-  { key: "location", value: { en: "Sarajevo, Bosnia and Herzegovina", "sr-Latn": "Sarajevo, Bosna i Hercegovina" } },
+  { key: "location", value: { en: "Sarajevo, BiH", "sr-Latn": "Sarajevo, BiH" } },
   { key: "experience" },
   { key: "focus", value: { en: "Full-stack web and mobile", "sr-Latn": "Full-stack web i mobilni razvoj" } },
   { key: "workStyle", value: { en: "Remote or hybrid, CET time zone", "sr-Latn": "Remote ili hibridno, CET vremenska zona" } },
