@@ -1,13 +1,15 @@
 import Link from "next/link";
+import { Great_Vibes } from "next/font/google";
 import { useTranslations } from "next-intl";
 
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
+const signatureFont = Great_Vibes({ weight: "400", subsets: ["latin"] });
+
 /**
- * The site's mark: initials on a brand tile, then the name and role. The tile
- * alone is what a favicon would be; the name drops off on the smallest screens
- * only if space runs out.
+ * The site's mark: the name written as a signature, linking home. It takes
+ * the text colour, so it follows the theme.
  */
 export function Monogram({ className }: { className?: string }) {
   const t = useTranslations("layout");
@@ -16,15 +18,13 @@ export function Monogram({ className }: { className?: string }) {
     <Link
       href="/"
       aria-label={`${siteConfig.name}, ${t("header.home")}`}
-      className={cn("group flex w-fit items-center gap-3", className)}
+      className={cn(
+        signatureFont.className,
+        "block w-fit text-[2rem] leading-none whitespace-nowrap text-foreground transition-opacity hover:opacity-70",
+        className,
+      )}
     >
-      <span className="flex size-9 items-center justify-center rounded-lg bg-brand text-sm font-semibold tracking-display text-brand-foreground transition-transform group-hover:-rotate-3">
-        {siteConfig.initials}
-      </span>
-      <span className="flex flex-col">
-        <span className="text-sm leading-5 font-semibold">{siteConfig.name}</span>
-        <span className="text-xs leading-4 text-muted-foreground">{t("role")}</span>
-      </span>
+      <span aria-hidden>NenadB</span>
     </Link>
   );
 }

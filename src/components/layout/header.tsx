@@ -13,13 +13,15 @@ import {
   LanguageMenuRows,
   LanguageSwitcher,
 } from "@/components/layout/language-switcher";
+import { Monogram } from "@/components/layout/monogram";
 import { NavLink } from "@/components/layout/nav-link";
 import { ThemeMenuRows, ThemeToggle } from "@/components/layout/theme-toggle";
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
 /**
- * Section links on the left; language, theme and Contact on the right. Below
+ * The signature and section links on the left; language, theme and Contact
+ * on the right. Below
  * `lg` the links, language and theme fold into a menu under the bar.
  * Always has its bottom border; transparent at the top of the page, frosted
  * once you scroll.
@@ -59,7 +61,9 @@ export function Header({ className }: { className?: string }) {
           aria-label={t("header.primaryNav")}
           className="flex items-center justify-between gap-6"
         >
-          <ul className="hidden items-center gap-1 lg:-ml-3 lg:flex">
+          <Monogram />
+
+          <ul className="hidden items-center gap-1 lg:flex">
             {siteConfig.nav.map((link) => {
               const active = isActive(link);
               return (
