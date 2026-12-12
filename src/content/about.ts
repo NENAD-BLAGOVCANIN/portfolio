@@ -13,8 +13,8 @@ export const story: Localized[] = [
     "sr-Latn": "Ja sam full-stack inženjer koji voli da vodi proizvod od prve šeme baze do poslednjeg piksela. Najveći deo mog rada je tamo gde se backend susreće sa interfejsom: API-ji na kojima je prijatno graditi i ekrani koji su brzi i jasni za korišćenje.",
   },
   {
-    en: "I started out building websites for local businesses, moved on to product teams at software companies, and along the way co-founded TaskCivic, a platform that helps cities hear from their residents. Running my own product taught me to care about the whole picture: performance, accessibility, onboarding and the support inbox.",
-    "sr-Latn": "Počeo sam praveći sajtove za lokalne firme, zatim prešao u produktne timove softverskih kompanija, a usput suosnovao TaskCivic, platformu koja pomaže gradovima da čuju svoje građane. Vođenje sopstvenog proizvoda naučilo me je da brinem o celoj slici: performansama, pristupačnosti, uvođenju korisnika i podršci.",
+    en: "I started out building websites for local businesses, moved on to product teams at software companies, and along the way built TaskCivic on my own, a platform that helps cities hear from their residents. Running my own product taught me to care about the whole picture: performance, accessibility, onboarding and the support inbox.",
+    "sr-Latn": "Počeo sam praveći sajtove za lokalne firme, zatim prešao u produktne timove softverskih kompanija, a usput sam napravio TaskCivic, platformu koja pomaže gradovima da čuju svoje građane. Vođenje sopstvenog proizvoda naučilo me je da brinem o celoj slici: performansama, pristupačnosti, uvođenju korisnika i podršci.",
   },
   {
     en: "Right now I'm looking for a team building something people use every day, where I can take ownership of features end to end and keep raising the bar on quality.",
@@ -72,23 +72,34 @@ export const principles: { icon: PrincipleIcon; title: Localized; body: Localize
   },
 ];
 
-/** "Toolbox": what I reach for, grouped. Names are not translated. */
+/**
+ * "Toolbox": what I reach for, grouped. Names are not translated. Real: taken
+ * from what TaskCivic and Livesuit are built with.
+ */
 export const skillGroups: { label: Localized; items: string[] }[] = [
   {
     label: { en: "Frontend", "sr-Latn": "Frontend" },
-    items: ["TypeScript", "React", "Next.js", "Tailwind CSS", "shadcn/ui", "React Query"],
+    items: ["TypeScript", "React", "Next.js", "Vite", "Tailwind CSS", "shadcn/ui", "React Query", "next-intl"],
   },
   {
     label: { en: "Mobile", "sr-Latn": "Mobilno" },
-    items: ["React Native", "Expo"],
+    items: ["React Native", "Expo", "Expo Router", "EAS"],
   },
   {
     label: { en: "Backend", "sr-Latn": "Backend" },
-    items: ["Node.js", "Python", "PostgreSQL", "Prisma", "REST", "GraphQL"],
+    items: ["Node.js", "Express", "PostgreSQL", "Prisma", "Zod", "OpenAPI", "Python"],
+  },
+  {
+    label: { en: "AI", "sr-Latn": "AI" },
+    items: ["Claude API", "Tool use"],
   },
   {
     label: { en: "Infrastructure", "sr-Latn": "Infrastruktura" },
-    items: ["Docker", "AWS", "Vercel", "GitHub Actions"],
+    items: ["Docker", "nginx", "Zitadel", "MinIO (S3)", "restic", "GitHub Actions"],
+  },
+  {
+    label: { en: "Testing", "sr-Latn": "Testiranje" },
+    items: ["Vitest", "Supertest"],
   },
 ];
 
