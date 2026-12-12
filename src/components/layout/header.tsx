@@ -21,7 +21,8 @@ import { cn } from "@/lib/utils";
 /**
  * Section links on the left; language, theme and Contact on the right. Below
  * `lg` the links, language and theme fold into a menu under the bar.
- * Transparent at the top of the page, frosted once you scroll.
+ * Always has its bottom border; transparent at the top of the page, frosted
+ * once you scroll.
  */
 export function Header({ className }: { className?: string }) {
   const t = useTranslations("layout");
@@ -49,7 +50,7 @@ export function Header({ className }: { className?: string }) {
         "sticky top-0 z-50 w-full transition-all duration-300",
         isScrolled || isMenuOpen
           ? "border-b bg-background/80 backdrop-blur-lg"
-          : "border-b border-transparent bg-transparent",
+          : "border-b bg-transparent",
         className,
       )}
     >
