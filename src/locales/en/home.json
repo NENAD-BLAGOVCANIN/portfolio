@@ -25,9 +25,16 @@
     "body": "A few words about how I work and what I'm looking for will go here."
   },
   "contact": {
-    "title": "Let's work together",
-    "description": "Contact details coming soon.",
-    "github": "Find me on GitHub"
+    "title": "Have a project in mind?",
+    "titleMuted": "Let's build it together.",
+    "description": "A website, a web app or a mobile app: tell me what you need and I'll reply within one business day with how I'd approach it.",
+    "start": "Start a project",
+    "email": "Email me",
+    "facts": {
+      "reply": "Reply within one business day",
+      "price": "Fixed price, agreed up front",
+      "remote": "Remote, CET time zone"
+    }
   },
   "stack": {
     "title": "My tech stack",

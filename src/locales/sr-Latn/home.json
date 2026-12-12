@@ -25,9 +25,16 @@
     "body": "Ovde će biti nekoliko reči o tome kako radim i šta tražim."
   },
   "contact": {
-    "title": "Hajde da sarađujemo",
-    "description": "Kontakt podaci uskoro.",
-    "github": "Pronađi me na GitHub-u"
+    "title": "Imate projekat na umu?",
+    "titleMuted": "Napravimo ga zajedno.",
+    "description": "Sajt, web aplikacija ili mobilna aplikacija: recite mi šta vam treba i odgovoriću u roku od jednog radnog dana sa predlogom kako bih pristupio.",
+    "start": "Pokreni projekat",
+    "email": "Pošalji mejl",
+    "facts": {
+      "reply": "Odgovor u roku od jednog radnog dana",
+      "price": "Fiksna cena, dogovorena unapred",
+      "remote": "Na daljinu, CET vremenska zona"
+    }
   },
   "stack": {
     "title": "Moje tehnologije",

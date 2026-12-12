@@ -1,4 +1,5 @@
 import { SiteShell } from "@/components/layout/site-shell";
+import { Contact } from "@/components/sections/contact";
 import { ExperienceHighlights } from "@/components/sections/experience-highlights";
 import { Hero } from "@/components/sections/hero";
 import { Projects } from "@/components/sections/projects";
@@ -9,8 +10,8 @@ import { Stack } from "@/components/sections/stack";
  * a few things built, the core stack, each with a way through to the full page. One column,
  * one left edge, sections separated by a hairline rather than bands.
  *
- * `About` and `Contact` (src/components/sections/) are kept out until they
- * have real content.
+ * It ends on `Contact`, which asks for the project. `About`
+ * (src/components/sections/) is kept out: the About page carries it.
  */
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
         <ExperienceHighlights />
         <Projects />
         <Stack />
+        <Contact />
       </main>
     </SiteShell>
   );
