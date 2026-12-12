@@ -1,0 +1,21 @@
+{
+  "page": {
+    "title": "Usluge",
+    "description": "Sajtovi, web aplikacije i mobilne aplikacije za male firme i startape, od početka do kraja, po fiksnoj ceni."
+  },
+  "from": "Od",
+  "perMonth": "/ mesečno",
+  "timeline": "Rok",
+  "start": "Pokreni projekat",
+  "sections": {
+    "packages": "Šta mogu da napravim za vas",
+    "guarantees": "Uz svaki projekat",
+    "process": "Kako izgleda saradnja",
+    "cta": "Niste sigurni šta vam treba?"
+  },
+  "pricesNote": "Cene su početne. Posle besplatnog razgovora dobijate jednu fiksnu cenu za vaš projekat.",
+  "cta": {
+    "body": "Opišite mi svoje poslovanje i šta vas usporava. Odgovoriću u roku od jednog radnog dana sa predlogom kako bih pristupio.",
+    "button": "Javite se"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "page": {
+    "title": "Contact",
+    "description": "Tell me about your project. I reply to every message within one business day."
+  },
+  "aside": {
+    "title": "Other ways to reach me",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "response": "Response time",
+    "responseValue": "Within one business day",
+    "location": "Based in",
+    "locationValue": "Sarajevo, BiH (CET), working remotely worldwide",
+    "next": "What happens next",
+    "nextBody": "I'll read your message, ask anything I need to know, and suggest a short call. If it's not a good fit, I'll say so and point you somewhere better."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "company": "Company",
+    "companyPlaceholder": "Optional",
+    "projectType": "What do you need?",
+    "projectTypes": {
+      "other": "Something else"
+    },
+    "budget": "Budget",
+    "budgets": {
+      "under2k": "Under €2k",
+      "2to5k": "€2k–5k",
+      "5to10k": "€5k–10k",
+      "over10k": "€10k+",
+      "notSure": "Not sure yet"
+    },
+    "timeline": "When do you need it?",
+    "timelines": {
+      "asap": "As soon as possible",
+      "months": "In 1–3 months",
+      "flexible": "Flexible"
+    },
+    "message": "About your project",
+    "messagePlaceholder": "What does your business do, and what should this help with?",
+    "honeypot": "Leave this field empty",
+    "privacy": "Your details are only used to reply to you. Nothing is stored on this site.",
+    "send": "Send message",
+    "sending": "Sending…",
+    "sent": {
+      "title": "Message sent",
+      "description": "Thanks! I'll reply to {email} within one business day."
+    },
+    "errors": {
+      "invalid": "Something in the form isn't right. Check your email address and message.",
+      "rate_limited": "That's a lot of messages in a short time. Please try again in a few minutes.",
+      "unavailable": "The message couldn't be sent right now."
+    },
+    "writeToMe": "You can also email me at <link>{email}</link>."
+  }
+}

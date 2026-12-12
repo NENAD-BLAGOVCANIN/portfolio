@@ -1,9 +1,11 @@
 import about from "./about.json";
 import colophon from "./colophon.json";
+import contact from "./contact.json";
 import experience from "./experience.json";
 import home from "./home.json";
 import layout from "./layout.json";
 import projects from "./projects.json";
+import services from "./services.json";
 
 /**
  * Every English string on the site, one namespace per page or feature.
@@ -13,7 +15,7 @@ import projects from "./projects.json";
  * a key added here and forgotten elsewhere is a type error rather than a blank
  * on the page.
  */
-const messages = { about, colophon, experience, home, layout, projects };
+const messages = { about, colophon, contact, experience, home, layout, projects, services };
 
 export type Messages = typeof messages;
 

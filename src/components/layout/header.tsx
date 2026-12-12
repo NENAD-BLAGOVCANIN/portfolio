@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { useTranslations } from "next-intl";
@@ -88,9 +89,9 @@ export function Header({ className }: { className?: string }) {
             <ThemeToggle className="hidden lg:inline-flex" />
 
             <Button asChild className="hidden md:inline-flex">
-              <a href={siteConfig.contactHref}>
+              <Link href={siteConfig.contactHref}>
                 {t("header.contact")}
-              </a>
+              </Link>
             </Button>
 
             <Button
@@ -120,9 +121,9 @@ export function Header({ className }: { className?: string }) {
             <Separator className="my-4" />
 
             <Button asChild className="w-full">
-              <a href={siteConfig.contactHref} onClick={close}>
+              <Link href={siteConfig.contactHref} onClick={close}>
                 {t("header.contact")}
-              </a>
+              </Link>
             </Button>
 
             <Separator className="my-4" />

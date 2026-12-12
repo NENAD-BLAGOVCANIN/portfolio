@@ -34,9 +34,10 @@ export const siteConfig = {
     { key: "about", href: "/about" },
     { key: "experience", href: "/experience" },
     { key: "projects", href: "/projects" },
+    { key: "services", href: "/services" },
   ],
-  /** Where "Contact Me" goes. */
-  contactHref: "mailto:nenadblagovcanin2@gmail.com",
+  /** Where "Contact Me" goes: the contact form. */
+  contactHref: "/contact",
   socials: [
     { label: "GitHub", href: "https://github.com/NENAD-BLAGOVCANIN", icon: GithubIcon },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/nenad-blagovcanin/", icon: LinkedinIcon },

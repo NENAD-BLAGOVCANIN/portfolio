@@ -1,0 +1,57 @@
+{
+  "page": {
+    "title": "Kontakt",
+    "description": "Opišite mi svoj projekat. Na svaku poruku odgovaram u roku od jednog radnog dana."
+  },
+  "aside": {
+    "title": "Drugi načini kontakta",
+    "email": "Mejl",
+    "linkedin": "LinkedIn",
+    "response": "Vreme odgovora",
+    "responseValue": "U roku od jednog radnog dana",
+    "location": "Lokacija",
+    "locationValue": "Sarajevo, BiH (CET), radim na daljinu sa celim svetom",
+    "next": "Šta sledi",
+    "nextBody": "Pročitaću vašu poruku, pitati sve što treba da znam i predložiti kratak razgovor. Ako nismo dobar spoj, reći ću vam to i uputiti vas na bolje rešenje."
+  },
+  "form": {
+    "name": "Ime",
+    "email": "Mejl",
+    "company": "Firma",
+    "companyPlaceholder": "Opciono",
+    "projectType": "Šta vam treba?",
+    "projectTypes": {
+      "other": "Nešto drugo"
+    },
+    "budget": "Budžet",
+    "budgets": {
+      "under2k": "Ispod 2.000 €",
+      "2to5k": "2.000–5.000 €",
+      "5to10k": "5.000–10.000 €",
+      "over10k": "10.000 €+",
+      "notSure": "Još ne znam"
+    },
+    "timeline": "Kada vam treba?",
+    "timelines": {
+      "asap": "Što pre",
+      "months": "Za 1–3 meseca",
+      "flexible": "Fleksibilno"
+    },
+    "message": "O vašem projektu",
+    "messagePlaceholder": "Čime se bavi vaša firma i u čemu bi ovo trebalo da pomogne?",
+    "honeypot": "Ostavite ovo polje prazno",
+    "privacy": "Vaši podaci se koriste samo za odgovor. Ništa se ne čuva na ovom sajtu.",
+    "send": "Pošalji poruku",
+    "sending": "Šalje se…",
+    "sent": {
+      "title": "Poruka je poslata",
+      "description": "Hvala! Odgovoriću na {email} u roku od jednog radnog dana."
+    },
+    "errors": {
+      "invalid": "Nešto u formi nije u redu. Proverite mejl adresu i poruku.",
+      "rate_limited": "Previše poruka za kratko vreme. Pokušajte ponovo za nekoliko minuta.",
+      "unavailable": "Poruku trenutno nije moguće poslati."
+    },
+    "writeToMe": "Možete mi pisati i na <link>{email}</link>."
+  }
+}

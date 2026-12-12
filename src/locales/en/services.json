@@ -1,0 +1,21 @@
+{
+  "page": {
+    "title": "Services",
+    "description": "Websites, web apps and mobile apps for small businesses and startups, built end to end by one engineer, at a fixed price."
+  },
+  "from": "From",
+  "perMonth": "/ month",
+  "timeline": "Timeline",
+  "start": "Start a project",
+  "sections": {
+    "packages": "What I can build for you",
+    "guarantees": "With every project",
+    "process": "How a project works",
+    "cta": "Not sure what you need?"
+  },
+  "pricesNote": "Prices are starting points. After a free call you get one fixed price for your project.",
+  "cta": {
+    "body": "Tell me about your business and what's slowing it down. I'll reply within one business day with how I'd approach it.",
+    "button": "Get in touch"
+  }
+}
