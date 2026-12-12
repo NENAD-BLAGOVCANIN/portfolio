@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "Kako je napravljen ovaj sajt",
+    "description": "Alati i odluke iza ovog portfolija. Izvorni kod je javan."
+  },
+  "sections": {
+    "stack": "Tehnologije",
+    "details": "Detalji",
+    "source": "Izvorni kod"
+  },
+  "details": {
+    "languages": {
+      "title": "Dva jezika, koje proverava kompajler",
+      "body": "Engleski i srpski, izabrani iz kolačića ili Accept-Language zaglavlja pregledača. Engleski je referenca: poruke svakog drugog jezika se proveravaju prema njemu, pa prevod koji nedostaje obara build umesto da ostavi prazno mesto."
+    },
+    "content": {
+      "title": "Sadržaj kao podaci",
+      "body": "Iskustvo, projekti i studije slučaja su u tipiziranim fajlovima sa oba jezika jedan pored drugog, pa dodavanje unosa nikad ne znači menjanje komponente."
+    },
+    "themes": {
+      "title": "Svetla, tamna i sistemska tema",
+      "body": "Svaka boja je dizajn token sa svetlom i tamnom vrednošću. Tema se primenjuje pre prvog iscrtavanja, pa nema treptaja pogrešne."
+    },
+    "scale": {
+      "title": "Jedna tipografska skala, jedna širina",
+      "body": "Svaki tekst koristi jedan od malog broja stilova, a svaka stranica deli širinu sadržaja zaglavlja, pa se ivice poklapaju od vrha do dna."
+    },
+    "signature": {
+      "title": "Potpis umesto logotipa",
+      "body": "Znak u zaglavlju je ispisan fontom Great Vibes. Favicon je isto slovo N, nacrtano iz obrisa samog fonta i malo podebljano da bude čitljivo na 16 piksela."
+    },
+    "server": {
+      "title": "Renderovano na serveru",
+      "body": "Stranice su React Server Components sa Cache Components, pa većina sajta stiže kao HTML. Brojke koje se menjaju, poput godina iskustva, keširaju se i preračunavaju svaki dan."
+    }
+  },
+  "source": "Pogledaj izvorni kod na GitHub-u"
+}

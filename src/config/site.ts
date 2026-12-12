@@ -24,6 +24,8 @@ export const siteConfig = {
    * text, the role and the nav labels are under `layout` in `src/locales/`.
    */
   availability: { available: true },
+  /** This site's own repository, linked from the colophon. */
+  sourceUrl: "https://github.com/NENAD-BLAGOVCANIN/portfolio",
   /** Mock: drop a real file at public/resume.pdf. */
   resumeUrl: "/resume.pdf",
   /** Every link is a page; labels are under `layout.nav.<key>`. */

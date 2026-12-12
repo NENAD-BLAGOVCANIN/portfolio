@@ -1,0 +1,38 @@
+{
+  "page": {
+    "title": "How this site is built",
+    "description": "The tools and decisions behind this portfolio. The source is public."
+  },
+  "sections": {
+    "stack": "Stack",
+    "details": "Details",
+    "source": "Source"
+  },
+  "details": {
+    "languages": {
+      "title": "Two languages, checked by the compiler",
+      "body": "English and Serbian, picked from a cookie or the browser's Accept-Language header. English is the reference: every other language's messages are type-checked against it, so a missing translation fails the build instead of leaving a blank."
+    },
+    "content": {
+      "title": "Content as data",
+      "body": "Experience, projects and case studies live in typed files with both languages side by side, so adding an entry never means touching a component."
+    },
+    "themes": {
+      "title": "Light, dark and system themes",
+      "body": "Every colour is a design token with a light and a dark value. The theme is applied before the first paint, so there is no flash of the wrong one."
+    },
+    "scale": {
+      "title": "One type scale, one width",
+      "body": "Every piece of text uses one of a small set of type styles, and every page shares the header's content width, so edges line up from top to bottom."
+    },
+    "signature": {
+      "title": "A signature, not a logo file",
+      "body": "The header mark is set in Great Vibes. The favicon is the same N, drawn from the font's own outlines and thickened slightly so it holds up at 16 pixels."
+    },
+    "server": {
+      "title": "Rendered on the server",
+      "body": "Pages are React Server Components with Cache Components, so most of the site ships as HTML. Figures that change, like years of experience, are cached and recomputed daily."
+    }
+  },
+  "source": "View the source on GitHub"
+}

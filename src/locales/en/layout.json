@@ -30,6 +30,7 @@
   },
   "footer": {
     "tagline": "Software developer portfolio.",
-    "nav": "Footer"
+    "nav": "Footer",
+    "colophon": "How this site is built"
   }
 }
