@@ -4,5 +4,30 @@
   "page": {
     "title": "Projects",
     "description": "Interfaces I've designed and built, from product sites to full web apps."
+  },
+  "caseStudy": "Read case study",
+  "caseStudyPage": {
+    "eyebrow": "Case study",
+    "back": "All projects",
+    "numbers": "By the numbers",
+    "built": "What I built",
+    "architecture": "Architecture",
+    "screens": "Screens",
+    "decisions": "Key decisions",
+    "tradeoff": "Trade-off",
+    "stack": "Stack",
+    "next": "Next case study"
+  },
+  "caseStudyDiagram": {
+    "citizen": "Residents, on the web",
+    "office": "City staff, in the browser",
+    "mobile": "Field staff, iOS and Android",
+    "edge": "One per server: TLS, routing and per-IP rate limits for every city",
+    "instance": "One city's instance",
+    "perCity": "repeated for every city",
+    "postgres": "The city's data",
+    "zitadel": "Sign-in and identity",
+    "minio": "Photo storage",
+    "caption": "Every city runs the same containers on its own private network, with its own databases. Only the edge is shared, and it routes each city's domains to that city's instance."
   }
 }

@@ -2,6 +2,7 @@ import type { StaticImageData } from "next/image";
 
 import taskcivicCitizen from "@/assets/projects/taskcivic-citizen.webp";
 import taskcivicLanding from "@/assets/projects/taskcivic-landing.webp";
+import livesuitSite from "@/assets/projects/livesuit-site.webp";
 import type { Localized } from "@/content/localized";
 
 export interface Project {
@@ -13,6 +14,8 @@ export interface Project {
   stack: string[];
   liveUrl?: string;
   codeUrl?: string;
+  /** Slug of the case study under `src/content/case-studies/`, if it has one. */
+  caseStudy?: string;
   /** Shown on the home page; keep it to three. */
   featured?: boolean;
 }
@@ -28,6 +31,7 @@ export const projects: Project[] = [
     image: taskcivicCitizen,
     stack: ["Next.js", "TypeScript", "Tailwind CSS"],
     liveUrl: "https://sarajevo.taskcivic.com",
+    caseStudy: "taskcivic",
     featured: true,
   },
   {
@@ -40,6 +44,20 @@ export const projects: Project[] = [
     image: taskcivicLanding,
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
     liveUrl: "https://taskcivic.com",
+    caseStudy: "taskcivic",
+    featured: true,
+  },
+  {
+    slug: "livesuit",
+    title: "Livesuit",
+    summary: {
+      en: "A personal operating system for goals, tasks, routines and challenges, with an AI assistant that turns a sentence into entries and writes each day's briefing. Mobile, web and desktop on one API. In private development.",
+      "sr-Latn": "Lični operativni sistem za ciljeve, zadatke, rutine i izazove, sa AI asistentom koji rečenicu pretvara u unose i piše dnevni pregled. Mobilna, web i desktop aplikacija na jednom API-ju. U privatnom razvoju.",
+    },
+    image: livesuitSite,
+    stack: ["React Native", "Express", "PostgreSQL", "Claude API"],
+    liveUrl: "https://livesuit.app",
+    caseStudy: "livesuit",
     featured: true,
   },
 ];

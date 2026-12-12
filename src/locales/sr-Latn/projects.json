@@ -4,5 +4,30 @@
   "page": {
     "title": "Projekti",
     "description": "Interfejsi koje sam dizajnirao i razvio, od prezentacionih sajtova do kompletnih veb aplikacija."
+  },
+  "caseStudy": "Pročitaj studiju slučaja",
+  "caseStudyPage": {
+    "eyebrow": "Studija slučaja",
+    "back": "Svi projekti",
+    "numbers": "U brojkama",
+    "built": "Šta sam napravio",
+    "architecture": "Arhitektura",
+    "screens": "Ekrani",
+    "decisions": "Ključne odluke",
+    "tradeoff": "Cena",
+    "stack": "Tehnologije",
+    "next": "Sledeća studija slučaja"
+  },
+  "caseStudyDiagram": {
+    "citizen": "Građani, na webu",
+    "office": "Gradske službe, u pregledaču",
+    "mobile": "Radnici na terenu, iOS i Android",
+    "edge": "Jedan po serveru: TLS, rutiranje i ograničenja po IP adresi za sve gradove",
+    "instance": "Instanca jednog grada",
+    "perCity": "ponavlja se za svaki grad",
+    "postgres": "Podaci grada",
+    "zitadel": "Prijava i identitet",
+    "minio": "Skladište fotografija",
+    "caption": "Svaki grad pokreće iste kontejnere na sopstvenoj privatnoj mreži, sa sopstvenim bazama. Deli se samo ivica, koja domene svakog grada usmerava na njegovu instancu."
   }
 }
