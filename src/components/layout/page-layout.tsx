@@ -10,26 +10,25 @@ interface PageLayoutProps {
   eyebrow?: string;
   title: React.ReactNode;
   description?: React.ReactNode;
-  /** A narrower measure, for pages that are mostly prose. */
-  prose?: boolean;
   children: React.ReactNode;
 }
 
 /**
  * The frame of every page other than the home page: a plain title and
- * subtitle at the top of the content, then the page itself.
+ * subtitle at the top of the content, then the page itself. Always the full
+ * `Container` width, so every page lines up with the header; cap a long
+ * paragraph's measure inside the page rather than narrowing the page.
  */
 export function PageLayout({
   eyebrow,
   title,
   description,
-  prose = false,
   children,
 }: PageLayoutProps) {
   return (
     <SiteShell>
       <main className="flex-1">
-        <Container className={cn("py-12 lg:py-16", prose && "max-w-3xl")}>
+        <Container className="py-12 lg:py-16">
           {eyebrow && (
             <div className="mb-4 flex flex-wrap items-center gap-2">
               <Badge variant="secondary">{eyebrow}</Badge>
