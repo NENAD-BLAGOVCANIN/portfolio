@@ -13,7 +13,8 @@
   "experience": {
     "title": "Experience",
     "description": "Where I've worked most recently.",
-    "seeAll": "See all experience"
+    "seeAll": "See all experience",
+    "current": "Current"
   },
   "projects": {
     "title": "Projects",
@@ -40,5 +41,15 @@
     "title": "My tech stack",
     "seeAll": "See full stack",
     "count": "{tools} tools across {areas} areas, from the database to the App Store."
+  },
+  "facts": {
+    "title": "By the numbers",
+    "years": "Years of experience",
+    "yearsNote": "Since {since}",
+    "countries": "Countries worked in",
+    "countriesNote": "Italy · BiH",
+    "companies": "Companies",
+    "tools": "Tools shipped with",
+    "toolsNote": "Across {areas} areas"
   }
 }

@@ -13,7 +13,8 @@
   "experience": {
     "title": "Iskustvo",
     "description": "Gde sam radio u poslednje vreme.",
-    "seeAll": "Pogledaj celo iskustvo"
+    "seeAll": "Pogledaj celo iskustvo",
+    "current": "Trenutno"
   },
   "projects": {
     "title": "Projekti",
@@ -40,5 +41,15 @@
     "title": "Moje tehnologije",
     "seeAll": "Pogledaj sve tehnologije",
     "count": "{tools} alata u {areas} oblasti, od baze podataka do App Store-a."
+  },
+  "facts": {
+    "title": "U brojkama",
+    "years": "Godina iskustva",
+    "yearsNote": "Od {since}",
+    "countries": "Zemlje rada",
+    "countriesNote": "Italija · BiH",
+    "companies": "Kompanije",
+    "tools": "Alata u produkciji",
+    "toolsNote": "U {areas} oblasti"
   }
 }

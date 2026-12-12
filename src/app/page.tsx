@@ -1,6 +1,7 @@
 import { SiteShell } from "@/components/layout/site-shell";
 import { Contact } from "@/components/sections/contact";
 import { ExperienceHighlights } from "@/components/sections/experience-highlights";
+import { Facts } from "@/components/sections/facts";
 import { Hero } from "@/components/sections/hero";
 import { Projects } from "@/components/sections/projects";
 import { Stack } from "@/components/sections/stack";
@@ -19,6 +20,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <ExperienceHighlights />
+        <Facts />
         <Projects />
         <Stack />
         <Contact />

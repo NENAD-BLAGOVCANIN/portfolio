@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
  * as supplied - not recoloured. A logo that is already a coloured tile
  * (`logoIsTile`) goes without the white tile. Without a logo, the initial.
  */
-function CompanyMark({
+export function CompanyMark({
   entry,
   compact,
 }: {
@@ -50,7 +50,7 @@ function CompanyMark({
   );
 }
 
-function formatDate(value: string, locale: string): string {
+export function formatDate(value: string, locale: string): string {
   const [year, month] = value.split("-").map(Number);
   if (!month) return String(year);
   return new Intl.DateTimeFormat(locale, {

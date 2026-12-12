@@ -23,7 +23,7 @@ export function Contact() {
   ];
 
   return (
-    <section id="contact" className="relative scroll-mt-24 overflow-hidden border-t bg-muted/30">
+    <section id="contact" className="relative scroll-mt-24 overflow-hidden border-t bg-muted/30 [.home-band+&]:border-t-0">
       {/* Dot grid across the whole band, softened only at its top and bottom edges. */}
       <div
         aria-hidden

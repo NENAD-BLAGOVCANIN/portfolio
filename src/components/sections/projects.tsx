@@ -9,7 +9,7 @@ export function Projects() {
   const t = useTranslations("home.projects");
 
   return (
-    <HomeSection id="projects" title={t("title")} seeAll={{ href: "/projects", label: t("seeAll") }}>
+    <HomeSection id="projects" band title={t("title")} seeAll={{ href: "/projects", label: t("seeAll") }}>
       <ProjectGrid projects={projects.filter((project) => project.featured).slice(0, 3)} />
     </HomeSection>
   );

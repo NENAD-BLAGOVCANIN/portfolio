@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { Typography } from "@/components/ui/typography";
+import { cn } from "@/lib/utils";
 
 /**
  * A home-page section: a hairline above, the title on the left edge every
@@ -19,18 +20,39 @@ export function HomeSection({
   id,
   title,
   seeAll,
+  band,
   children,
 }: {
   id: string;
+  /**
+   * Set the section on a full-width band: lines across the whole window and
+   * the dotted texture of the closing call to action, to break up the page.
+   */
+  band?: boolean;
   title: React.ReactNode;
   seeAll?: { href: string; label: React.ReactNode };
   children: React.ReactNode;
 }) {
   return (
-    <section id={id} className="scroll-mt-24">
-      <Container>
-        {/* The hairline is on this inner box so it spans the content, not the gutter. */}
-        <div className="border-t py-16 lg:py-24">
+    <section
+      id={id}
+      className={cn(
+        "scroll-mt-24 border-t",
+        band ? "home-band relative overflow-hidden border-b bg-muted/30" : "[.home-band+&]:border-t-0",
+      )}
+    >
+      {band && (
+        <div
+          aria-hidden
+          className="absolute inset-0 bg-[radial-gradient(circle,var(--border)_1px,transparent_1px)] [background-size:22px_22px] [mask-image:linear-gradient(to_bottom,transparent,black_20%,black_80%,transparent)]"
+        />
+      )}
+      <Container className={cn(band && "relative")}>
+        {/*
+          Sections are divided by full-width lines. A band draws one below it
+          too, so the section after a band leaves out its own.
+        */}
+        <div className="py-16 lg:py-24">
           <Typography variant="h2" className="mb-12 lg:mb-16">
             {title}
           </Typography>

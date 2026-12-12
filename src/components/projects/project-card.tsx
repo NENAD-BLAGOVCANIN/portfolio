@@ -5,7 +5,6 @@ import { useLocale, useTranslations } from "next-intl";
 
 import { GithubIcon } from "@/components/icons/github";
 import { Badge } from "@/components/ui/badge";
-import { Card } from "@/components/ui/card";
 import { Typography } from "@/components/ui/typography";
 import { localize } from "@/content/localized";
 import { cn } from "@/lib/utils";
@@ -21,19 +20,25 @@ export function ProjectCard({ project }: { project: Project }) {
   const locale = useLocale();
 
   const caseStudyHref = project.caseStudy ? `/projects/${project.caseStudy}` : null;
+  // A fixed 2:1 frame the screenshot fills, anchored at the top: the header
+  // and hero stay in view and the empty strip at the foot of the page is
+  // cropped away. It zooms in a touch when the card is hovered.
   const image = (
     <Image
       src={project.image}
       alt=""
-      sizes="(min-width: 1024px) 600px, 100vw"
-      className="aspect-[1200/710] h-auto w-full object-cover object-top transition-transform duration-300 hover:scale-[1.02]"
+      fill
+      sizes="(min-width: 768px) 500px, 100vw"
+      className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none"
     />
   );
+  const frame = "relative block aspect-[2/1] overflow-hidden border-b bg-muted";
 
   return (
-    <Card className="gap-0 overflow-hidden py-0">
+    // The same tile as the tech stack: hairline border, lifts on hover.
+    <div className="group flex flex-col overflow-hidden rounded-xl border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-foreground/20 hover:shadow-md motion-reduce:hover:translate-y-0">
       {caseStudyHref ? (
-        <Link href={caseStudyHref} tabIndex={-1} aria-hidden className="block border-b bg-muted">
+        <Link href={caseStudyHref} tabIndex={-1} aria-hidden className={frame}>
           {image}
         </Link>
       ) : (
@@ -43,7 +48,7 @@ export function ProjectCard({ project }: { project: Project }) {
           rel="noopener noreferrer"
           tabIndex={-1}
           aria-hidden
-          className="block border-b bg-muted"
+          className={frame}
         >
           {image}
         </a>
@@ -71,10 +76,10 @@ export function ProjectCard({ project }: { project: Project }) {
           {caseStudyHref && (
             <Link
               href={caseStudyHref}
-              className="group inline-flex items-center gap-1 text-sm font-medium text-brand underline-offset-4 hover:underline"
+              className="group/link inline-flex items-center gap-1 text-sm font-medium text-brand underline-offset-4 hover:underline"
             >
               {t("caseStudy")}
-              <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+              <ArrowRight className="size-4 transition-transform group-hover/link:translate-x-0.5" />
             </Link>
           )}
           {project.liveUrl && (
@@ -104,7 +109,7 @@ export function ProjectCard({ project }: { project: Project }) {
           )}
         </div>
       </div>
-    </Card>
+    </div>
   );
 }
 
