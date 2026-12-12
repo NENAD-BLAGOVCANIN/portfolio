@@ -4,7 +4,6 @@ import { ArrowRight, Briefcase, Globe, Mail, MapPin } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 import portrait from "@/assets/portrait.png";
-import { LinkedinIcon } from "@/components/icons/linkedin";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
@@ -78,14 +77,6 @@ export async function Hero() {
                 {t("email")}
               </a>
             </Button>
-            {siteConfig.linkedinUrl && (
-              <Button size="lg" variant="secondary" asChild>
-                <a href={siteConfig.linkedinUrl} target="_blank" rel="noopener noreferrer">
-                  <LinkedinIcon />
-                  {t("linkedin")}
-                </a>
-              </Button>
-            )}
           </div>
         </div>
 

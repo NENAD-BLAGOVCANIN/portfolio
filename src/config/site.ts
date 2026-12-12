@@ -8,7 +8,7 @@ import { LinkedinIcon } from "@/components/icons/linkedin";
 export const siteConfig = {
   name: "Nenad Blagov",
   email: "nenadblagovcanin2@gmail.com",
-  /** Set to the full profile URL to show the LinkedIn button in the hero. */
+  /** The full profile URL, for the About page's LinkedIn button; null hides it. */
   linkedinUrl: "https://www.linkedin.com/in/nenad-blagovcanin/" as string | null,
   /**
    * When the career started (Singularity, Aug 2022), as YYYY-MM. The hero's
