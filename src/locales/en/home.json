@@ -6,7 +6,6 @@
     "experience": "{years}+ years of experience",
     "location": "Sarajevo, BiH",
     "remote": "Remote",
-    "stack": "Core stack",
     "viewProjects": "View projects",
     "email": "Email me",
     "portraitAlt": "Portrait of {name}"
@@ -29,5 +28,9 @@
     "title": "Let's work together",
     "description": "Contact details coming soon.",
     "github": "Find me on GitHub"
+  },
+  "stack": {
+    "title": "Tech stack",
+    "seeAll": "See full stack"
   }
 }

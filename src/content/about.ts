@@ -72,37 +72,6 @@ export const principles: { icon: PrincipleIcon; title: Localized; body: Localize
   },
 ];
 
-/**
- * "Toolbox": what I reach for, grouped. Names are not translated. Real: taken
- * from what TaskCivic and Livesuit are built with.
- */
-export const skillGroups: { label: Localized; items: string[] }[] = [
-  {
-    label: { en: "Frontend", "sr-Latn": "Frontend" },
-    items: ["TypeScript", "React", "Next.js", "Vite", "Tailwind CSS", "shadcn/ui", "React Query", "next-intl"],
-  },
-  {
-    label: { en: "Mobile", "sr-Latn": "Mobilno" },
-    items: ["React Native", "Expo", "Expo Router", "EAS"],
-  },
-  {
-    label: { en: "Backend", "sr-Latn": "Backend" },
-    items: ["Node.js", "Express", "PostgreSQL", "Prisma", "Zod", "OpenAPI", "Python"],
-  },
-  {
-    label: { en: "AI", "sr-Latn": "AI" },
-    items: ["Claude API", "Tool use"],
-  },
-  {
-    label: { en: "Infrastructure", "sr-Latn": "Infrastruktura" },
-    items: ["Docker", "nginx", "Zitadel", "MinIO (S3)", "restic", "GitHub Actions"],
-  },
-  {
-    label: { en: "Testing", "sr-Latn": "Testiranje" },
-    items: ["Vitest", "Supertest"],
-  },
-];
-
 /** "Education": newest first. */
 export const education: { title: Localized; school: Localized; period: string }[] = [
   {

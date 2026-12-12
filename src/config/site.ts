@@ -16,8 +16,6 @@ export const siteConfig = {
    * its own.
    */
   careerStart: "2022-08",
-  /** The hero's "Core stack" row, from what recent projects are built with. */
-  stack: ["TypeScript", "React", "Next.js", "React Native", "Node.js", "Python", "PostgreSQL", "Docker"],
   initials: "NB",
   /**
    * Shown as the pill in the header. Set `available: false` to hide it. Its

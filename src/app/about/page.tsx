@@ -5,6 +5,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { LinkedinIcon } from "@/components/icons/linkedin";
 import { PageSection } from "@/components/layout/page-section";
 import { PageLayout } from "@/components/layout/page-layout";
+import { StackList } from "@/components/stack/stack-list";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
@@ -15,7 +16,6 @@ import {
   facts,
   interests,
   principles,
-  skillGroups,
   story,
   type PrincipleIcon,
 } from "@/content/about";
@@ -94,21 +94,8 @@ export default async function AboutPage() {
           </div>
         </PageSection>
 
-        <PageSection title={t("sections.skills")}>
-          <dl className="space-y-4">
-            {skillGroups.map((group) => (
-              <div key={group.label.en} className="grid gap-2 sm:grid-cols-[7.5rem_1fr] sm:gap-4">
-                <dt className="pt-0.5 text-sm text-muted-foreground">{localize(group.label, locale)}</dt>
-                <dd className="flex flex-wrap gap-1.5">
-                  {group.items.map((item) => (
-                    <Badge key={item} variant="outline" className="font-normal">
-                      {item}
-                    </Badge>
-                  ))}
-                </dd>
-              </div>
-            ))}
-          </dl>
+        <PageSection id="stack" title={t("sections.skills")}>
+          <StackList />
         </PageSection>
 
         <PageSection title={t("sections.education")}>

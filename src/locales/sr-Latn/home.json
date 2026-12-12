@@ -6,7 +6,6 @@
     "experience": "{years, plural, one {#+ godina} few {#+ godine} other {#+ godina}} iskustva",
     "location": "Sarajevo, BiH",
     "remote": "Rad na daljinu",
-    "stack": "Glavne tehnologije",
     "viewProjects": "Pogledaj projekte",
     "email": "Pošalji email",
     "portraitAlt": "Portret: {name}"
@@ -29,5 +28,9 @@
     "title": "Hajde da sarađujemo",
     "description": "Kontakt podaci uskoro.",
     "github": "Pronađi me na GitHub-u"
+  },
+  "stack": {
+    "title": "Tehnologije",
+    "seeAll": "Pogledaj sve tehnologije"
   }
 }

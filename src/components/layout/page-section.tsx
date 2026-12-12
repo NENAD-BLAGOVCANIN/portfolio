@@ -9,16 +9,19 @@ import { cn } from "@/lib/utils";
  * the type scale.
  */
 export function PageSection({
+  id,
   title,
   className,
   children,
 }: {
+  /** An anchor to link to the section, e.g. `/about#stack`. */
+  id?: string;
   title: string;
   className?: string;
   children: React.ReactNode;
 }) {
   return (
-    <section className={cn("py-12", className)}>
+    <section id={id} className={cn("scroll-mt-24 py-12", className)}>
       <Typography variant="h3" as="h2" className="mb-6">
         {title}
       </Typography>

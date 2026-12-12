@@ -7,7 +7,7 @@
     "story": "Ukratko",
     "facts": "Na prvi pogled",
     "principles": "Kako radim",
-    "skills": "Alati",
+    "skills": "Tehnologije",
     "education": "Obrazovanje",
     "interests": "Van posla"
   },
@@ -25,5 +25,9 @@
     "body": "Ako zapošljavate ili gradite nešto zanimljivo, rado ću čuti više.",
     "email": "Pošalji mejl",
     "linkedin": "LinkedIn"
+  },
+  "stack": {
+    "daily": "Koristim svakodnevno",
+    "shipped": "Koristio u projektima"
   }
 }

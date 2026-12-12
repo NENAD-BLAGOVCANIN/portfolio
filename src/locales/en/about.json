@@ -7,7 +7,7 @@
     "story": "Background",
     "facts": "At a glance",
     "principles": "How I work",
-    "skills": "Toolbox",
+    "skills": "Tech stack",
     "education": "Education",
     "interests": "Outside of work"
   },
@@ -25,5 +25,9 @@
     "body": "If you're hiring or building something interesting, I'd like to hear about it.",
     "email": "Email me",
     "linkedin": "LinkedIn"
+  },
+  "stack": {
+    "daily": "Use daily",
+    "shipped": "Have shipped with"
   }
 }

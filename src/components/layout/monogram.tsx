@@ -20,7 +20,9 @@ export function Monogram({ className }: { className?: string }) {
       aria-label={`${siteConfig.name}, ${t("header.home")}`}
       className={cn(
         signatureFont.className,
-        "block w-fit text-[2rem] leading-none whitespace-nowrap text-foreground transition-opacity hover:opacity-70",
+        // Great Vibes carries far more ascent than descent, so its ink sits
+        // ~0.1em above the centre of its line box; nudge it back down.
+        "block w-fit translate-y-[0.1em] text-[2rem] leading-none whitespace-nowrap text-foreground transition-opacity hover:opacity-70",
         className,
       )}
     >
