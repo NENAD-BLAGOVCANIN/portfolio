@@ -20,8 +20,8 @@ import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
 /**
- * The signature and section links on the left; language, theme and Contact
- * on the right. Below
+ * The signature on the left, section links centred, language, theme and
+ * Contact held right: a `1fr auto 1fr` grid, as on the TaskCivic site. Below
  * `lg` the links, language and theme fold into a menu under the bar.
  * Always has its bottom border; transparent at the top of the page, frosted
  * once you scroll.
@@ -59,7 +59,7 @@ export function Header({ className }: { className?: string }) {
       <Container className="py-3.5">
         <nav
           aria-label={t("header.primaryNav")}
-          className="flex items-center justify-between gap-6"
+          className="flex items-center justify-between gap-6 lg:grid lg:grid-cols-[1fr_auto_1fr]"
         >
           <Monogram />
 
@@ -83,7 +83,7 @@ export function Header({ className }: { className?: string }) {
             })}
           </ul>
 
-          <div className="ml-auto flex items-center gap-2">
+          <div className="ml-auto flex items-center gap-2 lg:justify-self-end">
             <LanguageSwitcher className="hidden lg:inline-flex" />
             <ThemeToggle className="hidden lg:inline-flex" />
 
