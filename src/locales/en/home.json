@@ -46,8 +46,7 @@
     "title": "By the numbers",
     "years": "Years of experience",
     "yearsNote": "Since {since}",
-    "countries": "Countries worked in",
-    "countriesNote": "Italy · BiH",
+    "countries": "Countries worked for",
     "companies": "Companies",
     "tools": "Tools shipped with",
     "toolsNote": "Across {areas} areas"

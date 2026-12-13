@@ -21,6 +21,8 @@ export interface ExperienceEntry {
   type: EmploymentType;
   workMode: WorkMode;
   location: Localized;
+  /** Where the company itself is based, short form; counted on the home page. */
+  companyCountry: Localized;
   /** "YYYY-MM". */
   start: string;
   /** Same format; null while it's a current role. */
@@ -45,6 +47,7 @@ export const experience: ExperienceEntry[] = [
       en: "Bolzano, Trentino-Alto Adige, Italy",
       "sr-Latn": "Bolcano, Trentino-Južni Tirol, Italija",
     },
+    companyCountry: { en: "Italy", "sr-Latn": "Italija" },
     start: "2025-02",
     end: null,
     summary: {
@@ -75,6 +78,7 @@ export const experience: ExperienceEntry[] = [
       en: "Sarajevo, Federation of Bosnia and Herzegovina, Bosnia and Herzegovina",
       "sr-Latn": "Sarajevo, Federacija Bosne i Hercegovine, Bosna i Hercegovina",
     },
+    companyCountry: { en: "Germany", "sr-Latn": "Nemačka" },
     start: "2025-02",
     end: null,
     summary: {
@@ -105,6 +109,7 @@ export const experience: ExperienceEntry[] = [
       en: "Sarajevo, Federation of Bosnia and Herzegovina, Bosnia and Herzegovina",
       "sr-Latn": "Sarajevo, Federacija Bosne i Hercegovine, Bosna i Hercegovina",
     },
+    companyCountry: { en: "Austria", "sr-Latn": "Austrija" },
     start: "2024-10",
     end: "2025-02",
     summary: {
@@ -133,6 +138,7 @@ export const experience: ExperienceEntry[] = [
       en: "Sarajevo, Federation of Bosnia and Herzegovina, Bosnia and Herzegovina",
       "sr-Latn": "Sarajevo, Federacija Bosne i Hercegovine, Bosna i Hercegovina",
     },
+    companyCountry: { en: "Austria", "sr-Latn": "Austrija" },
     start: "2024-04",
     end: "2024-05",
     summary: {
@@ -159,6 +165,7 @@ export const experience: ExperienceEntry[] = [
       en: "East Sarajevo, Republika Srpska, Bosnia and Herzegovina",
       "sr-Latn": "Istočno Sarajevo, Republika Srpska, Bosna i Hercegovina",
     },
+    companyCountry: { en: "BiH", "sr-Latn": "BiH" },
     start: "2022-08",
     end: "2023-12",
     summary: {

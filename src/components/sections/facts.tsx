@@ -6,6 +6,7 @@ import { CountUp } from "@/components/facts/count-up";
 import { Container } from "@/components/ui/container";
 import { siteConfig } from "@/config/site";
 import { experience } from "@/content/experience";
+import { localize } from "@/content/localized";
 import { stackCount } from "@/content/stack";
 import { getYearsOfExperience } from "@/lib/experience";
 
@@ -21,8 +22,8 @@ export async function Facts() {
   const years = await getYearsOfExperience();
 
   const companies = [...new Map(experience.map((entry) => [entry.company, entry])).values()];
-  // The country is the last part of each location, in English so it is counted once.
-  const countries = new Set(experience.map((entry) => entry.location.en.split(",").at(-1)?.trim()));
+  // Countries of the companies worked for, not where the work was done; once each, oldest first.
+  const countries = [...new Set(experience.toReversed().map((entry) => localize(entry.companyCountry, locale)))];
 
   const facts = [
     {
@@ -32,7 +33,7 @@ export async function Facts() {
       label: t("years"),
       note: t("yearsNote", { since: formatDate(siteConfig.careerStart, locale) }),
     },
-    { icon: Globe2, value: countries.size, label: t("countries"), note: t("countriesNote") },
+    { icon: Globe2, value: countries.length, label: t("countries"), note: countries.join(" · ") },
     {
       icon: Building2,
       value: companies.length,
