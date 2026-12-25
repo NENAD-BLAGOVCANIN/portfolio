@@ -7,7 +7,7 @@ import nexyoLogo from "@/assets/logos/nexyo.jpeg";
 import singularityLogo from "@/assets/logos/singularity.jpeg";
 import type { Localized } from "@/content/localized";
 
-export type EmploymentType = "fullTime" | "partTime" | "freelance" | "contract";
+export type EmploymentType = "fullTime" | "partTime" | "freelance" | "contract" | "contractFullTime";
 export type WorkMode = "onSite" | "hybrid" | "remote";
 
 export interface ExperienceEntry {
@@ -41,7 +41,7 @@ export const experience: ExperienceEntry[] = [
     logo: beyondSecurityLogo,
     logoIsTile: true,
     role: { en: "Full Stack Software Developer", "sr-Latn": "Full-stack softverski programer" },
-    type: "fullTime",
+    type: "contractFullTime",
     workMode: "hybrid",
     location: {
       en: "Bolzano, Trentino-Alto Adige, Italy",
@@ -72,7 +72,7 @@ export const experience: ExperienceEntry[] = [
     company: "beebucket",
     logo: beebucketLogo,
     role: { en: "Senior Frontend Developer", "sr-Latn": "Senior frontend programer" },
-    type: "fullTime",
+    type: "contractFullTime",
     workMode: "remote",
     location: {
       en: "Sarajevo, Federation of Bosnia and Herzegovina, Bosnia and Herzegovina",

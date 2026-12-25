@@ -4,7 +4,8 @@
     "fullTime": "Full-time",
     "partTime": "Part-time",
     "freelance": "Freelance",
-    "contract": "Contract"
+    "contract": "Contract",
+    "contractFullTime": "Contract, full-time"
   },
   "page": {
     "title": "Experience",

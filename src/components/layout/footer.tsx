@@ -6,8 +6,8 @@ import { Container } from "@/components/ui/container";
 import { siteConfig } from "@/config/site";
 
 /**
- * The social icons, and one quiet link to how the site is built: the header
- * already carries the navigation.
+ * The social icons, one quiet link to how the site is built, and the business
+ * behind it: the header already carries the navigation.
  */
 export function Footer() {
   const t = useTranslations("layout.footer");
@@ -36,6 +36,7 @@ export function Footer() {
         >
           {t("colophon")}
         </Link>
+        <p className="text-xs text-muted-foreground">{t("business", { company: siteConfig.company })}</p>
       </Container>
     </footer>
   );

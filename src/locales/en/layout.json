@@ -32,6 +32,7 @@
   "footer": {
     "tagline": "Software developer portfolio.",
     "nav": "Footer",
+    "business": "{company}, registered sole proprietorship",
     "colophon": "How this site is built"
   }
 }

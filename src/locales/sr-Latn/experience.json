@@ -4,7 +4,8 @@
     "fullTime": "Puno radno vreme",
     "partTime": "Pola radnog vremena",
     "freelance": "Freelance",
-    "contract": "Ugovor"
+    "contract": "Ugovor",
+    "contractFullTime": "Ugovor, puno radno vreme"
   },
   "page": {
     "title": "Iskustvo",

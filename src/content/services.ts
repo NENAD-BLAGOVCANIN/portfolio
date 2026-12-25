@@ -142,5 +142,5 @@ export const guarantees: Localized[] = [
   { en: "You own the code and the accounts", "sr-Latn": "Kod i nalozi su vaši" },
   { en: "A working preview every week", "sr-Latn": "Funkcionalni pregled svake nedelje" },
   { en: "30 days of free fixes after launch", "sr-Latn": "30 dana besplatnih ispravki posle pokretanja" },
-  { en: "Invoices in EUR, contracts in English or local languages", "sr-Latn": "Fakture u EUR, ugovori na engleskom ili lokalnom jeziku" },
+  { en: "Contracts and EUR invoices from OpenMind, my registered business", "sr-Latn": "Ugovori i fakture u EUR od moje registrovane firme OpenMind" },
 ];

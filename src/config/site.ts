@@ -7,6 +7,8 @@ import { LinkedinIcon } from "@/components/icons/linkedin";
 
 export const siteConfig = {
   name: "Nenad Blagov",
+  /** The registered sole proprietorship that contracts and invoices clients. */
+  company: "OpenMind",
   email: "nenadblagovcanin2@gmail.com",
   /** The full profile URL, for the About page's LinkedIn button; null hides it. */
   linkedinUrl: "https://www.linkedin.com/in/nenad-blagovcanin/" as string | null,
