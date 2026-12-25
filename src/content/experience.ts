@@ -79,8 +79,8 @@ export const experience: ExperienceEntry[] = [
       "sr-Latn": "Sarajevo, Federacija Bosne i Hercegovine, Bosna i Hercegovina",
     },
     companyCountry: { en: "Germany", "sr-Latn": "Nemačka" },
-    start: "2025-02",
-    end: null,
+    start: "2024-10",
+    end: "2025-02",
     summary: {
       en: "Led the frontend of AI Hub, an enterprise data sovereignty platform, architected from scratch in React 19 and TypeScript.",
       "sr-Latn": "Vodio frontend za AI Hub, enterprise platformu za suverenitet podataka, koji sam arhitektonski postavio od nule u React-u 19 i TypeScript-u.",
