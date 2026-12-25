@@ -72,15 +72,6 @@ export const principles: { icon: PrincipleIcon; title: Localized; body: Localize
   },
 ];
 
-/** "Education": newest first. */
-export const education: { title: Localized; school: Localized; period: string }[] = [
-  {
-    title: { en: "BSc, Computer Science", "sr-Latn": "Bachelor, računarske nauke" },
-    school: { en: "University of Sarajevo", "sr-Latn": "Univerzitet u Sarajevu" },
-    period: "2018 – 2022",
-  },
-];
-
 /** "Outside of work": a few short phrases. */
 export const interests: Localized[] = [
   { en: "Hiking the mountains around Sarajevo", "sr-Latn": "Planinarenje po planinama oko Sarajeva" },

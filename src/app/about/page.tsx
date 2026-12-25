@@ -12,7 +12,6 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Typography } from "@/components/ui/typography";
 import { siteConfig } from "@/config/site";
 import {
-  education,
   facts,
   interests,
   principles,
@@ -36,7 +35,7 @@ const principleIcons: Record<PrincipleIcon, LucideIcon> = {
 
 /**
  * One narrow column read top to bottom: who, then the facts a recruiter
- * screens for, then how I work, the tools, education and the rest. Each
+ * screens for, then how I work, the tools and the rest. Each
  * section is a label on the left and its content on the right, divided by
  * hairlines, so the page scans like a settings screen rather than a brochure.
  */
@@ -96,24 +95,6 @@ export default async function AboutPage() {
 
         <PageSection id="stack" title={t("sections.skills")}>
           <StackList />
-        </PageSection>
-
-        <PageSection title={t("sections.education")}>
-          <ul className="space-y-4">
-            {education.map((entry) => (
-              <li key={entry.period} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                <div>
-                  <Typography variant="subtitle2">{localize(entry.title, locale)}</Typography>
-                  <Typography variant="body2" color="secondary">
-                    {localize(entry.school, locale)}
-                  </Typography>
-                </div>
-                <Typography variant="body2" color="secondary" className="tabular-nums">
-                  {entry.period}
-                </Typography>
-              </li>
-            ))}
-          </ul>
         </PageSection>
 
         <PageSection title={t("sections.interests")}>
