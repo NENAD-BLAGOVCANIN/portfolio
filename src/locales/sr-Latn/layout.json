@@ -4,6 +4,7 @@
     "description": "Portfolio softverskog inženjera."
   },
   "role": "Softverski inženjer",
+  "downloadCv": "Preuzmi CV",
   "nav": {
     "home": "Početna",
     "about": "O meni",
@@ -14,7 +15,6 @@
   "header": {
     "home": "početna",
     "contact": "Kontaktiraj me",
-    "resume": "Biografija",
     "available": "Dostupan za saradnju",
     "openMenu": "Otvori meni",
     "closeMenu": "Zatvori meni",

@@ -4,6 +4,7 @@
     "description": "Software developer portfolio."
   },
   "role": "Software Developer",
+  "downloadCv": "Download CV",
   "nav": {
     "home": "Home",
     "about": "About",
@@ -14,7 +15,6 @@
   "header": {
     "home": "home",
     "contact": "Contact Me",
-    "resume": "Résumé",
     "available": "Available for work",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",

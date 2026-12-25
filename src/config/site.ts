@@ -24,8 +24,8 @@ export const siteConfig = {
   availability: { available: true },
   /** This site's own repository, linked from the colophon. */
   sourceUrl: "https://github.com/NENAD-BLAGOVCANIN/portfolio",
-  /** Mock: drop a real file at public/resume.pdf. */
-  resumeUrl: "/resume.pdf",
+  /** The CV in `public/`, made from `cv/cv.html` by `cv/build.sh`. */
+  resumeUrl: "/Nenad-Blagov-CV.pdf",
   /** Every link is a page; labels are under `layout.nav.<key>`. */
   nav: [
     { key: "home", href: "/" },

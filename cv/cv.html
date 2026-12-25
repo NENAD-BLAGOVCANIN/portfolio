@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nenad Blagov - Full-Stack Software Engineer - CV</title>
+<!-- Source of public/Nenad-Blagov-CV.pdf; run ./build.sh after editing. -->
+<style>
+@font-face { font-family: Geist; src: url(assets/geist-latin-ext.woff2) format("woff2"); font-weight: 100 900; unicode-range: U+0100-02BA, U+1E00-1E9F; }
+@font-face { font-family: Geist; src: url(assets/geist-latin.woff2) format("woff2"); font-weight: 100 900; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2191-2193, U+2212; }
+@page { size: A4; margin: 14mm 0 12mm; }
+@page :first { margin-top: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --ink: #18181b; --body: #3f3f46; --muted: #6b6b74; --line: #e4e4e7; --pad: 16mm; --rail: 34mm; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font: 400 9.2pt/1.5 Geist, sans-serif; color: var(--body); width: 210mm; }
+a { color: inherit; text-decoration: none; }
+
+header > div { flex: 1; }
+header { background: #f4f4f5; color: var(--ink); padding: 12mm var(--pad) 10mm; display: flex; justify-content: space-between; align-items: center; gap: 10mm; }
+h1 { font-size: 31pt; line-height: 1.05; font-weight: 600; letter-spacing: -.02em; word-spacing: .06em; }
+.role { font-size: 12.5pt; color: var(--body); margin-top: 2mm; letter-spacing: -.01em; }
+.contact { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 1.1mm 9mm; margin-top: 6mm; font-size: 8.6pt; }
+.contact div { display: flex; }
+.contact dt { width: 18mm; flex: none; color: var(--muted); }
+.contact dd { color: var(--ink); }
+.photo { width: 36mm; height: 36mm; border-radius: 5mm; object-fit: cover; flex: none; }
+
+main { padding: 0 var(--pad); }
+section { padding-top: 6.5mm; }
+h2 { font-size: 11.5pt; font-weight: 600; letter-spacing: -.015em; color: var(--ink); padding-bottom: 2mm; border-bottom: .35mm solid var(--ink); margin-bottom: 4mm; break-after: avoid; }
+.profile { padding-top: 7.5mm; }
+.profile p { font-size: 11pt; line-height: 1.5; color: var(--ink); letter-spacing: -.008em; }
+
+.entry { display: grid; grid-template-columns: var(--rail) 1fr; column-gap: 5mm; break-inside: avoid; }
+.entry + .entry { margin-top: 5mm; }
+.rail { font-size: 8.4pt; line-height: 1.55; color: var(--muted); padding-top: .4mm; }
+.rail strong { display: block; font-weight: 500; color: var(--ink); }
+h3 { font-size: 10.5pt; line-height: 1.35; font-weight: 600; color: var(--ink); letter-spacing: -.01em; }
+h3 span { font-weight: 400; color: var(--muted); }
+.lead { margin-top: .8mm; }
+ul { list-style: none; margin-top: 1.4mm; }
+/* No positioning here: it moves bullets out of order in the PDF's text, which recruiters' software reads. */
+li { display: flex; margin-top: .8mm; }
+li::before { content: ""; flex: none; margin: 1.95mm 2.5mm 0 0; width: 1.1mm; height: 1.1mm; border-radius: 50%; background: #a1a1aa; }
+.tech { margin-top: 1.7mm; font-size: 8.3pt; color: var(--muted); }
+
+.skills { display: grid; grid-template-columns: var(--rail) 1fr; gap: 1.7mm 5mm; }
+.skills dt { font-weight: 500; color: var(--ink); }
+.keep { break-inside: avoid; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Nenad Blagov</h1>
+    <p class="role">Full-Stack Software Engineer</p>
+    <dl class="contact">
+      <div><dt>Location</dt><dd>Sarajevo, Bosnia and Herzegovina</dd></div>
+      <div><dt>Work</dt><dd>Remote, CET time zone</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:nenadblagovcanin2@gmail.com">nenadblagovcanin2@gmail.com</a></dd></div>
+      <div><dt>Portfolio</dt><dd><a href="https://nenadblagov.com">nenadblagov.com</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/nenad-blagovcanin/">in/nenad-blagovcanin</a></dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/NENAD-BLAGOVCANIN">NENAD-BLAGOVCANIN</a></dd></div>
+    </dl>
+  </div>
+  <img class="photo" src="assets/portrait.jpg" alt="Portrait of Nenad Blagov">
+</header>
+<main>
+
+<section class="profile">
+  <p>Full-stack engineer with 4+ years of experience building products end to end: backend services and APIs, web and mobile apps, and the infrastructure they run on. I have worked for companies in Italy, Germany, Austria and Bosnia and Herzegovina, and I build and run my own smart-city platform.</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="entry">
+    <div class="rail"><strong>Feb 2025 – Present</strong>Bolzano, Italy<br>Full-time, hybrid</div>
+    <div>
+      <h3>Full Stack Software Developer <span>· beyond security Italy</span></h3>
+      <ul>
+        <li>Build personal safety products end to end: iOS and Android apps, REST APIs and responsive web platforms.</li>
+        <li>Develop complex mobile features, including real-time location tracking, geofencing and push notifications.</li>
+        <li>Architect backend services in FastAPI with PostgreSQL and JWT authentication.</li>
+        <li>Manage deployment pipelines, write E2E tests and maintain Docker-based development and production environments.</li>
+        <li>Contribute to several projects in parallel, including internal AI development tools.</li>
+      </ul>
+      <p class="tech">React Native, Expo, React, TypeScript, Python, FastAPI, PostgreSQL, Docker, AWS, Maestro, Playwright</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="rail"><strong>Feb 2025 – Present</strong>Germany<br>Full-time, remote</div>
+    <div>
+      <h3>Senior Frontend Developer <span>· beebucket</span></h3>
+      <ul>
+        <li>Lead the frontend of AI Hub, an enterprise platform for managing, acquiring and sharing data assets securely and in line with legal and compliance standards.</li>
+        <li>Architected the whole application from scratch in React 19, TypeScript and Material UI.</li>
+        <li>Built the data catalog, workflow orchestration, AI chatbot integration and real-time data dashboards.</li>
+        <li>Implemented OIDC/OAuth sign-in and multi-language support, and set up Playwright E2E tests in CI/CD.</li>
+      </ul>
+      <p class="tech">React 19, TypeScript, Material UI, OIDC / OAuth, i18n, Playwright</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="rail"><strong>Oct 2024 – Feb 2025</strong>Austria<br>Freelance, remote</div>
+    <div>
+      <h3>Frontend Developer <span>· nexyo</span></h3>
+      <ul>
+        <li>Independently built the entire web interface of Daseen, a search engine for dataset profiles across distributed dataspace networks.</li>
+        <li>Delivered search with advanced filtering, detailed profile views and a landing page, on a Django REST API.</li>
+      </ul>
+      <p class="tech">JavaScript, React, Django REST Framework, Docker</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="rail"><strong>Apr 2024 – May 2024</strong>Austria<br>Freelance, remote</div>
+    <div>
+      <h3>Frontend Developer <span>· emprium</span></h3>
+      <ul>
+        <li>Turned Figma designs into responsive, working UI for a Django-based data industry platform.</li>
+      </ul>
+      <p class="tech">Django, HTML5, Figma</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="rail"><strong>Aug 2022 – Dec 2023</strong>East Sarajevo, BiH<br>Full-time, on-site</div>
+    <div>
+      <h3>Full Stack Software Developer <span>· Singularity.IS</span></h3>
+      <ul>
+        <li>Played a key part in developing a real-time chat application with React, Node.js and Socket.io.</li>
+        <li>Worked on several projects with cross-functional teams, across PHP, Python and TypeScript stacks.</li>
+      </ul>
+      <p class="tech">React, Node.js, Socket.io, Laravel, Yii2, PHP, FastAPI, Angular, TypeScript</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Own products</h2>
+
+  <div class="entry">
+    <div class="rail"><strong>Feb 2026 – Present</strong>Web, iOS, Android<br>Sole engineer<a href="https://taskcivic.com"><br>taskcivic.com</a></div>
+    <div>
+      <h3>TaskCivic <span>· Smart-city platform</span></h3>
+      <p class="lead">Residents report problems on a map, city managers turn reports into tasks, and field staff complete them from a mobile app.</p>
+      <ul>
+        <li>Designed, built and operate three apps, the API and the infrastructure, with demos live for five cities in six languages.</li>
+        <li>Gave every city its own isolated install, with scripts that create, deploy, back up and restore it in one command each.</li>
+        <li>Test the API against a real PostgreSQL database for every user role, with checks on each pull request in CI.</li>
+      </ul>
+      <p class="tech">Next.js, React, React Native, Expo, Node.js, Express, Prisma, PostgreSQL, Docker, nginx, GitHub Actions</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="rail"><strong>Dec 2026 – Present</strong>Web, live demo<br>Sole engineer<a href="https://blokpilot.com"><br>blokpilot.com</a></div>
+    <div>
+      <h3>BlokPilot <span>· Sales platform for real estate developers</span></h3>
+      <p class="lead">A public website where buyers browse homes with prices and availability, and an admin panel where the developer's team runs the sales.</p>
+      <ul>
+        <li>Designed and built the website, admin panel, API and infrastructure, with the site in six languages.</li>
+        <li>Built 3D apartment tours that buyers walk through in the browser.</li>
+        <li>Made changes in the admin panel show on the public site within seconds, by refreshing only the cached pages affected.</li>
+      </ul>
+      <p class="tech">Next.js, React, TypeScript, Three.js, Node.js, Express, Prisma, PostgreSQL, Zitadel, Docker, nginx</p>
+    </div>
+  </div>
+</section>
+
+<section class="keep">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Programming</dt><dd>TypeScript, JavaScript, Python, SQL, HTML and CSS, PHP, Bash</dd>
+    <dt>Frontend</dt><dd>React, Next.js, Vite, Tailwind CSS, shadcn/ui, Material UI, TanStack Query, React Hook Form, Zod, Angular</dd>
+    <dt>Mobile, desktop</dt><dd>React Native, Expo, EAS Build, push notifications, background location, maps, Electron</dd>
+    <dt>Backend, data</dt><dd>Node.js, Express, FastAPI, SQLAlchemy, Prisma, Django, Laravel, REST, OpenAPI, PostgreSQL, Redis, S3</dd>
+    <dt>AI, auth</dt><dd>Claude API, OpenAI API, tool use, OIDC / OAuth 2, JWT, Zitadel</dd>
+    <dt>Infrastructure</dt><dd>Docker, nginx, GitHub Actions, Linux servers, AWS, Netlify, Sentry</dd>
+    <dt>Testing</dt><dd>Playwright, Vitest, Supertest, pytest, Jest, Maestro, Detox</dd>
+  </dl>
+</section>
+
+<section class="keep">
+  <h2>Languages</h2>
+  <p>Bosnian/Serbian (native), English (fluent)</p>
+</section>
+</main>
+</body>
+</html>

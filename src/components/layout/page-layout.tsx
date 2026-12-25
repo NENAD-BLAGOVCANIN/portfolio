@@ -10,6 +10,8 @@ interface PageLayoutProps {
   eyebrow?: string;
   title: React.ReactNode;
   description?: React.ReactNode;
+  /** Buttons under the description. */
+  actions?: React.ReactNode;
   children: React.ReactNode;
 }
 
@@ -23,6 +25,7 @@ export function PageLayout({
   eyebrow,
   title,
   description,
+  actions,
   children,
 }: PageLayoutProps) {
   return (
@@ -34,7 +37,9 @@ export function PageLayout({
               <Badge variant="secondary">{eyebrow}</Badge>
             </div>
           )}
-          <PageHeader title={title} description={description} className="mb-10 max-w-2xl lg:mb-12" />
+          <PageHeader title={title} description={description} className="mb-10 max-w-2xl lg:mb-12">
+            {actions && <div className="flex flex-wrap gap-2 pt-2">{actions}</div>}
+          </PageHeader>
           {children}
         </Container>
       </main>

@@ -1,9 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Briefcase, Globe, Mail, MapPin } from "lucide-react";
+import { ArrowRight, Briefcase, Globe, MapPin } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 import portrait from "@/assets/portrait.png";
+import { DownloadCvButton } from "@/components/cv/download-cv-button";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
@@ -71,12 +72,7 @@ export async function Hero() {
                 <ArrowRight />
               </Link>
             </Button>
-            <Button size="lg" variant="secondary" asChild>
-              <a href={`mailto:${siteConfig.email}`}>
-                <Mail />
-                {t("email")}
-              </a>
-            </Button>
+            <DownloadCvButton size="lg" />
           </div>
         </div>
 
