@@ -31,7 +31,7 @@ export const projects: Project[] = [
     },
     image: blokpilotHome,
     stack: ["Next.js", "Three.js", "Express", "PostgreSQL", "Claude API"],
-    liveUrl: "https://demo.blokpilot.com",
+    liveUrl: "https://blokpilot.com",
     caseStudy: "blokpilot",
     featured: true,
   },
