@@ -7,6 +7,8 @@ import { LinkedinIcon } from "@/components/icons/linkedin";
 
 export const siteConfig = {
   name: "Nenad Blagov",
+  /** Where the site is served; `www` redirects here. */
+  url: "https://nenadblagov.com",
   /** The registered sole proprietorship that contracts and invoices clients. */
   company: "OpenMind",
   email: "nenadblagovcanin2@gmail.com",
