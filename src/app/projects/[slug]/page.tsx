@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
@@ -8,6 +7,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { PageSection as Section } from "@/components/layout/page-section";
 import { ArchitectureDiagram, BlokPilotDiagram } from "@/components/case-study/architecture-diagram";
 import { PageLayout } from "@/components/layout/page-layout";
+import { ThemedImage } from "@/components/projects/themed-image";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -79,10 +79,10 @@ export default async function CaseStudyPage({ params }: PageProps<"/projects/[sl
       </dl>
 
       <div className="overflow-hidden rounded-2xl border bg-muted">
-        <Image
-          src={study.hero}
+        <ThemedImage
+          image={study.hero}
           alt=""
-          preload
+          fetchPriority="high"
           sizes="(min-width: 1024px) 976px, 100vw"
           className="aspect-[1200/710] h-auto w-full object-cover object-top"
         />
@@ -139,8 +139,8 @@ export default async function CaseStudyPage({ params }: PageProps<"/projects/[sl
               {gallery.images.map((item) => (
                 <figure key={item.alt.en} className={cn(item.wide && "sm:col-span-2")}>
                   <div className="overflow-hidden rounded-2xl border bg-muted">
-                    <Image
-                      src={item.image}
+                    <ThemedImage
+                      image={item.image}
                       alt={localize(item.alt, locale)}
                       sizes={item.wide ? "(min-width: 1024px) 976px, 100vw" : "(min-width: 1024px) 480px, (min-width: 640px) 50vw, 100vw"}
                       className="h-auto w-full"
@@ -166,8 +166,8 @@ export default async function CaseStudyPage({ params }: PageProps<"/projects/[sl
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               {study.screens.map((screen) => (
                 <div key={screen.alt.en} className="overflow-hidden rounded-2xl border bg-muted">
-                  <Image
-                    src={screen.image}
+                  <ThemedImage
+                    image={screen.image}
                     alt={localize(screen.alt, locale)}
                     sizes="(min-width: 640px) 240px, 50vw"
                     className="h-auto w-full"

@@ -1,5 +1,5 @@
-import site from "@/assets/projects/livesuit-site.webp";
 import type { CaseStudy } from "@/content/case-studies/types";
+import { screenshots } from "@/content/screenshots";
 
 /*
  * The Livesuit case study. Figures and claims come from the Livesuit
@@ -15,7 +15,7 @@ export const livesuit: CaseStudy = {
     en: "A personal operating system for ambitious people: goals, tasks, routines and challenges in one place, with an AI assistant that turns a sentence into entries and writes a short briefing for each day. Mobile, web and desktop on one API, built on my own.",
     "sr-Latn": "Lični operativni sistem za ambiciozne ljude: ciljevi, zadaci, rutine i izazovi na jednom mestu, uz AI asistenta koji rečenicu pretvara u unose i za svaki dan piše kratak pregled. Mobilna, web i desktop aplikacija na jednom API-ju, sve sam napravio sam.",
   },
-  hero: site,
+  hero: screenshots.livesuitSite,
   links: [{ label: { en: "livesuit.app", "sr-Latn": "livesuit.app" }, href: "https://livesuit.app" }],
 
   meta: [

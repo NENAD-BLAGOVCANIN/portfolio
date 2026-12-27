@@ -1,19 +1,5 @@
-import adminOverview from "@/assets/projects/blokpilot-admin-overview.webp";
-import adminProjects from "@/assets/projects/blokpilot-admin-projects.webp";
-import floorPlan from "@/assets/projects/blokpilot-floor-plan.webp";
-import home from "@/assets/projects/blokpilot-home.webp";
-import landing from "@/assets/projects/blokpilot-landing.webp";
-import landingBrands from "@/assets/projects/blokpilot-landing-brands.webp";
-import landingSteps from "@/assets/projects/blokpilot-landing-steps.webp";
-import mobileApartments from "@/assets/projects/blokpilot-mobile-apartments.webp";
-import mobileHome from "@/assets/projects/blokpilot-mobile-home.webp";
-import mobileProgress from "@/assets/projects/blokpilot-mobile-progress.webp";
-import mobileUnit from "@/assets/projects/blokpilot-mobile-unit.webp";
-import project from "@/assets/projects/blokpilot-project.webp";
-import projects from "@/assets/projects/blokpilot-projects.webp";
-import tourOverview from "@/assets/projects/blokpilot-tour-overview.webp";
-import tourWalk from "@/assets/projects/blokpilot-tour-walk.webp";
 import type { CaseStudy } from "@/content/case-studies/types";
+import { screenshots } from "@/content/screenshots";
 
 /*
  * The BlokPilot case study. Figures and claims come from the BlokPilot
@@ -29,10 +15,10 @@ export const blokpilot: CaseStudy = {
     en: "A sales platform for real estate developers: a public site where buyers browse homes with prices, availability and 3D tours, and an admin panel where the sales team runs it all. It can turn a floor plan drawing into an apartment buyers walk through in the browser. Designed, built and run on my own.",
     "sr-Latn": "Prodajna platforma za investitore u stanogradnji: javni sajt na kom kupci pregledaju stanove sa cenama, dostupnošću i 3D obilascima, i admin panel iz kog prodajni tim vodi sve. Crtež tlocrta može da pretvori u stan kroz koji kupac prošeta u pregledaču. Sve sam sam dizajnirao, napravio i održavam.",
   },
-  hero: home,
+  hero: screenshots.blokpilotLanding,
   links: [
-    { label: { en: "Live demo", "sr-Latn": "Demo uživo" }, href: "https://demo.blokpilot.com" },
     { label: { en: "Product site", "sr-Latn": "Sajt proizvoda" }, href: "https://blokpilot.com" },
+    { label: { en: "Live demo", "sr-Latn": "Demo uživo" }, href: "https://demo.blokpilot.com" },
   ],
   diagram: "blokpilot",
 
@@ -111,22 +97,22 @@ export const blokpilot: CaseStudy = {
     {
       title: { en: "From a floor plan to a walk through it", "sr-Latn": "Od tlocrta do šetnje kroz stan" },
       intro: {
-        en: "The same apartment three times: the drawing as uploaded, the model built from it, and the view from inside.",
-        "sr-Latn": "Isti stan tri puta: crtež kako je otpremljen, model napravljen iz njega i pogled iznutra.",
+        en: "The same apartment three times: the drawing, the model built from it, and the view from inside.",
+        "sr-Latn": "Isti stan tri puta: crtež, model napravljen iz njega i pogled iznutra.",
       },
       images: [
         {
-          image: floorPlan,
+          image: screenshots.blokpilotFloorPlan,
           alt: { en: "Architect's floor plan of a two-bedroom apartment, with room areas and dimensions", "sr-Latn": "Tlocrt stana sa dve spavaće sobe, sa površinama i merama" },
           caption: { en: "1. The drawing, uploaded as a PDF or an image.", "sr-Latn": "1. Crtež, otpremljen kao PDF ili slika." },
         },
         {
-          image: tourOverview,
+          image: screenshots.blokpilotTourOverview,
           alt: { en: "3D model of the same apartment seen from above", "sr-Latn": "3D model istog stana viđen odozgo" },
           caption: { en: "2. The model, to turn around and zoom.", "sr-Latn": "2. Model koji se okreće i uvećava." },
         },
         {
-          image: tourWalk,
+          image: screenshots.blokpilotTourWalk,
           alt: { en: "Standing in the apartment's living room, looking at a green kitchen with a marble worktop", "sr-Latn": "Pogled iz dnevnog boravka na zelenu kuhinju sa mermernom radnom pločom" },
           caption: { en: "3. Walking through it at eye level, with the daylight worked out in advance.", "sr-Latn": "3. Šetnja u visini očiju, sa unapred izračunatim dnevnim svetlom." },
           wide: true,
@@ -141,22 +127,28 @@ export const blokpilot: CaseStudy = {
       },
       images: [
         {
-          image: projects,
+          image: screenshots.blokpilotHome,
+          alt: { en: "Home page of the demo developer's site, with a modern villa behind the headline", "sr-Latn": "Početna strana demo sajta, sa modernom vilom iza naslova" },
+          caption: { en: "What a buyer sees first, in the developer's own name and look.", "sr-Latn": "Ono što kupac prvo vidi, pod imenom i u izgledu investitora." },
+          wide: true,
+        },
+        {
+          image: screenshots.blokpilotProjects,
           alt: { en: "Public list of projects with their construction status", "sr-Latn": "Javna lista projekata sa statusom gradnje" },
           caption: { en: "Buyers see every project and how far along it is.", "sr-Latn": "Kupci vide svaki projekat i dokle je stigla gradnja." },
         },
         {
-          image: project,
+          image: screenshots.blokpilotProject,
           alt: { en: "Public page of one project, with photos", "sr-Latn": "Javna stranica jednog projekta, sa fotografijama" },
           caption: { en: "A project's own page, down to each home.", "sr-Latn": "Stranica projekta, sve do pojedinačnog stana." },
         },
         {
-          image: adminOverview,
+          image: screenshots.blokpilotAdminOverview,
           alt: { en: "Admin overview with sold, reserved and available counts and a monthly sales chart", "sr-Latn": "Pregled u admin panelu sa brojem prodatih, rezervisanih i slobodnih stanova i grafikonom prodaje" },
           caption: { en: "Staff open the panel to where sales stand.", "sr-Latn": "Tim u panelu odmah vidi kako stoji prodaja." },
         },
         {
-          image: adminProjects,
+          image: screenshots.blokpilotAdminProjects,
           alt: { en: "Admin table of projects with units left to sell", "sr-Latn": "Tabela projekata u admin panelu sa preostalim stanovima" },
           caption: { en: "What's live, and what's left to sell in each project.", "sr-Latn": "Šta je objavljeno i šta je ostalo za prodaju u svakom projektu." },
         },
@@ -170,18 +162,12 @@ export const blokpilot: CaseStudy = {
       },
       images: [
         {
-          image: landing,
-          alt: { en: "BlokPilot's home page: a ready-made website for your real estate projects", "sr-Latn": "Početna strana BlokPilot-a: gotov sajt za projekte u stanogradnji" },
-          caption: { en: "The offer in one sentence, beside the product itself.", "sr-Latn": "Ponuda u jednoj rečenici, uz sam proizvod." },
-          wide: true,
-        },
-        {
-          image: landingSteps,
+          image: screenshots.blokpilotLandingSteps,
           alt: { en: "Three illustrated steps: add a photo, see it on the website, receive inquiries", "sr-Latn": "Tri ilustrovana koraka: dodavanje fotografije, prikaz na sajtu, prijem upita" },
           caption: { en: "Everyday tasks shown as small scenes from the interface.", "sr-Latn": "Svakodnevni poslovi prikazani kao mali prizori iz interfejsa." },
         },
         {
-          image: landingBrands,
+          image: screenshots.blokpilotLandingBrands,
           alt: { en: "The same website in the colours of three example companies", "sr-Latn": "Isti sajt u bojama tri primera kompanija" },
           caption: { en: "One product in three made-up companies' colours.", "sr-Latn": "Jedan proizvod u bojama tri izmišljene kompanije." },
         },
@@ -190,10 +176,10 @@ export const blokpilot: CaseStudy = {
   ],
 
   screens: [
-    { image: mobileHome, alt: { en: "The site's home page on a phone", "sr-Latn": "Početna strana sajta na telefonu" } },
-    { image: mobileApartments, alt: { en: "Apartments for sale on a phone", "sr-Latn": "Stanovi u prodaji na telefonu" } },
-    { image: mobileUnit, alt: { en: "One apartment with its price and availability", "sr-Latn": "Jedan stan sa cenom i dostupnošću" } },
-    { image: mobileProgress, alt: { en: "A project's construction and sales progress", "sr-Latn": "Napredak gradnje i prodaje projekta" } },
+    { image: screenshots.blokpilotMobileHome, alt: { en: "The site's home page on a phone", "sr-Latn": "Početna strana sajta na telefonu" } },
+    { image: screenshots.blokpilotMobileApartments, alt: { en: "Apartments for sale on a phone", "sr-Latn": "Stanovi u prodaji na telefonu" } },
+    { image: screenshots.blokpilotMobileUnit, alt: { en: "One apartment with its price and availability", "sr-Latn": "Jedan stan sa cenom i dostupnošću" } },
+    { image: screenshots.blokpilotMobileProgress, alt: { en: "A project's construction and sales progress", "sr-Latn": "Napredak gradnje i prodaje projekta" } },
   ],
 
   decisions: [

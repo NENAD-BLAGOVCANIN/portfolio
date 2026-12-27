@@ -1,9 +1,9 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 
 import { GithubIcon } from "@/components/icons/github";
+import { ThemedImage } from "@/components/projects/themed-image";
 import { Badge } from "@/components/ui/badge";
 import { Typography } from "@/components/ui/typography";
 import { localize } from "@/content/localized";
@@ -24,11 +24,11 @@ export function ProjectCard({ project }: { project: Project }) {
   // and hero stay in view and the empty strip at the foot of the page is
   // cropped away. It zooms in a touch when the card is hovered.
   const image = (
-    <Image
-      src={project.image}
+    <ThemedImage
+      image={project.image}
       alt=""
       fill
-      sizes="(min-width: 768px) 500px, 100vw"
+      sizes="(min-width: 1024px) 480px, (min-width: 768px) 50vw, 100vw"
       className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none"
     />
   );

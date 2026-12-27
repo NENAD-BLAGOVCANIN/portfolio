@@ -1,6 +1,5 @@
-import type { StaticImageData } from "next/image";
-
 import type { Localized } from "@/content/localized";
+import type { Screenshot } from "@/content/screenshots";
 
 /** A project written up in depth, rendered at `/projects/<slug>`. */
 export interface CaseStudy {
@@ -10,7 +9,7 @@ export interface CaseStudy {
   status?: Localized;
   summary: Localized;
   /** The lead picture: a screenshot, 1200 x 710. */
-  hero: StaticImageData;
+  hero: Screenshot;
   links: { label: Localized; href: string }[];
   /** Role, timeline, platforms: a row of label and value. */
   meta: { label: Localized; value: Localized }[];
@@ -27,10 +26,10 @@ export interface CaseStudy {
     title: Localized;
     intro?: Localized;
     /** Two to a row; a `wide` one takes the whole row. */
-    images: { image: StaticImageData; alt: Localized; caption: Localized; wide?: boolean }[];
+    images: { image: Screenshot; alt: Localized; caption: Localized; wide?: boolean }[];
   }[];
   /** Phone screenshots, portrait. */
-  screens?: { image: StaticImageData; alt: Localized }[];
+  screens?: { image: Screenshot; alt: Localized }[];
   /** The decisions worth explaining, with the cost where there was one. */
   decisions: { title: Localized; body: Localized; tradeoff?: Localized }[];
   stack: { label: Localized; items: string[] }[];

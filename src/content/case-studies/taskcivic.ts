@@ -1,10 +1,5 @@
-
-import citizen from "@/assets/projects/taskcivic-citizen.webp";
-import mobileHome from "@/assets/projects/taskcivic-mobile-home.webp";
-import mobileMap from "@/assets/projects/taskcivic-mobile-map.webp";
-import mobileReport from "@/assets/projects/taskcivic-mobile-report.webp";
-import mobileTask from "@/assets/projects/taskcivic-mobile-task.webp";
 import type { CaseStudy } from "@/content/case-studies/types";
+import { screenshots } from "@/content/screenshots";
 
 /*
  * The TaskCivic case study. Every figure and claim here comes from the
@@ -20,7 +15,7 @@ export const taskcivic: CaseStudy = {
     en: "A platform cities use to take in residents' reports, turn them into work for their staff, and close the loop. I designed, built and run all of it on my own: three apps, an API, and the infrastructure that gives every city its own isolated install.",
     "sr-Latn": "Platforma preko koje gradovi primaju prijave građana, pretvaraju ih u zadatke za svoje službe i zatvaraju krug. Sve sam sam dizajnirao, napravio i održavam: tri aplikacije, API i infrastrukturu koja svakom gradu daje sopstvenu, izolovanu instalaciju.",
   },
-  hero: citizen,
+  hero: screenshots.taskcivicCitizen,
   links: [
     { label: { en: "Sarajevo demo", "sr-Latn": "Demo za Sarajevo" }, href: "https://sarajevo.taskcivic.com" },
     { label: { en: "Product site", "sr-Latn": "Sajt proizvoda" }, href: "https://taskcivic.com" },
@@ -99,10 +94,10 @@ export const taskcivic: CaseStudy = {
   ],
 
   screens: [
-    { image: mobileHome, alt: { en: "Mobile app home: today's tasks and progress", "sr-Latn": "Početni ekran mobilne aplikacije: današnji zadaci i napredak" } },
-    { image: mobileMap, alt: { en: "A task on the map", "sr-Latn": "Zadatak na mapi" } },
-    { image: mobileTask, alt: { en: "Task detail with location and assignee", "sr-Latn": "Detalji zadatka sa lokacijom i zaduženom osobom" } },
-    { image: mobileReport, alt: { en: "Reporting a problem from the field", "sr-Latn": "Prijava problema sa terena" } },
+    { image: screenshots.taskcivicMobileHome, alt: { en: "Mobile app home: today's tasks and progress", "sr-Latn": "Početni ekran mobilne aplikacije: današnji zadaci i napredak" } },
+    { image: screenshots.taskcivicMobileMap, alt: { en: "A task on the map", "sr-Latn": "Zadatak na mapi" } },
+    { image: screenshots.taskcivicMobileTask, alt: { en: "Task detail with location and assignee", "sr-Latn": "Detalji zadatka sa lokacijom i zaduženom osobom" } },
+    { image: screenshots.taskcivicMobileReport, alt: { en: "Reporting a problem from the field", "sr-Latn": "Prijava problema sa terena" } },
   ],
 
   decisions: [
