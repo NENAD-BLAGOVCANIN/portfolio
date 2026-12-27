@@ -6,7 +6,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 
 import { PageSection as Section } from "@/components/layout/page-section";
-import { ArchitectureDiagram } from "@/components/case-study/architecture-diagram";
+import { ArchitectureDiagram, BlokPilotDiagram } from "@/components/case-study/architecture-diagram";
 import { PageLayout } from "@/components/layout/page-layout";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -15,6 +15,7 @@ import { Stat } from "@/components/ui/stat";
 import { Typography } from "@/components/ui/typography";
 import { caseStudies, getCaseStudy } from "@/content/case-studies";
 import { localize } from "@/content/localized";
+import { cn } from "@/lib/utils";
 
 export function generateStaticParams() {
   return caseStudies.map((study) => ({ slug: study.slug }));
@@ -127,9 +128,36 @@ export default async function CaseStudyPage({ params }: PageProps<"/projects/[sl
           </div>
         </Section>
 
-        {study.diagram === "taskcivic" && (
+        {study.galleries?.map((gallery) => (
+          <Section key={gallery.title.en} title={localize(gallery.title, locale)}>
+            {gallery.intro && (
+              <Typography variant="body1" color="secondary" className="-mt-2 mb-6 max-w-2xl text-pretty">
+                {localize(gallery.intro, locale)}
+              </Typography>
+            )}
+            <div className="grid gap-x-4 gap-y-6 sm:grid-cols-2">
+              {gallery.images.map((item) => (
+                <figure key={item.alt.en} className={cn(item.wide && "sm:col-span-2")}>
+                  <div className="overflow-hidden rounded-2xl border bg-muted">
+                    <Image
+                      src={item.image}
+                      alt={localize(item.alt, locale)}
+                      sizes={item.wide ? "(min-width: 1024px) 976px, 100vw" : "(min-width: 1024px) 480px, (min-width: 640px) 50vw, 100vw"}
+                      className="h-auto w-full"
+                    />
+                  </div>
+                  <figcaption className="mt-2.5 text-sm text-muted-foreground">
+                    {localize(item.caption, locale)}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </Section>
+        ))}
+
+        {study.diagram && (
           <Section title={t("architecture")}>
-            <ArchitectureDiagram />
+            {study.diagram === "blokpilot" ? <BlokPilotDiagram /> : <ArchitectureDiagram />}
           </Section>
         )}
 

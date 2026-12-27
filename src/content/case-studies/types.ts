@@ -21,7 +21,14 @@ export interface CaseStudy {
   /** The parts of the product, one card each. */
   surfaces: { name: string; who: Localized; body: Localized; stack: string }[];
   /** A drawn architecture diagram, by name; see `components/case-study`. */
-  diagram?: "taskcivic";
+  diagram?: "taskcivic" | "blokpilot";
+  /** Groups of desktop screenshots, 1200 x 710 in shape, each its own section. */
+  galleries?: {
+    title: Localized;
+    intro?: Localized;
+    /** Two to a row; a `wide` one takes the whole row. */
+    images: { image: StaticImageData; alt: Localized; caption: Localized; wide?: boolean }[];
+  }[];
   /** Phone screenshots, portrait. */
   screens?: { image: StaticImageData; alt: Localized }[];
   /** The decisions worth explaining, with the cost where there was one. */

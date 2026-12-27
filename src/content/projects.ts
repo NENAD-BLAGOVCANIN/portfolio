@@ -1,6 +1,7 @@
 import type { StaticImageData } from "next/image";
 
-import taskcivicCitizen from "@/assets/projects/taskcivic-citizen.webp";
+import blokpilotHome from "@/assets/projects/blokpilot-home.webp";
+import blokpilotLanding from "@/assets/projects/blokpilot-landing.webp";
 import taskcivicLanding from "@/assets/projects/taskcivic-landing.webp";
 import livesuitSite from "@/assets/projects/livesuit-site.webp";
 import type { Localized } from "@/content/localized";
@@ -9,7 +10,7 @@ export interface Project {
   slug: string;
   title: string;
   summary: Localized;
-  /** A screenshot, 1200 x 710 (about 16:10). */
+  /** A screenshot in the shape of 1200 x 710, at that size or twice it. */
   image: StaticImageData;
   stack: string[];
   liveUrl?: string;
@@ -22,17 +23,29 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    slug: "taskcivic-citizen",
-    title: "TaskCivic · City app",
+    slug: "blokpilot",
+    title: "BlokPilot",
     summary: {
-      en: "The app residents use to report what they notice in their city, follow each report through to the fix, and see everything on a live map. Runs per city, in the city's own name and colours.",
-      "sr-Latn": "Aplikacija u kojoj građani prijavljuju ono što primete u svom gradu, prate svaku prijavu do rešenja i vide sve na mapi uživo. Radi za svaki grad posebno, pod imenom i u bojama grada.",
+      en: "A sales platform for real estate developers. Buyers browse homes with live prices and availability, and walk through apartments in 3D tours built from floor plans. The sales team runs it all from an admin panel.",
+      "sr-Latn": "Prodajna platforma za investitore u stanogradnji. Kupci pregledaju stanove sa aktuelnim cenama i dostupnošću i šetaju kroz 3D obilaske napravljene iz tlocrta. Prodajni tim sve vodi iz admin panela.",
     },
-    image: taskcivicCitizen,
-    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
-    liveUrl: "https://sarajevo.taskcivic.com",
-    caseStudy: "taskcivic",
+    image: blokpilotHome,
+    stack: ["Next.js", "Three.js", "Express", "PostgreSQL", "Claude API"],
+    liveUrl: "https://demo.blokpilot.com",
+    caseStudy: "blokpilot",
     featured: true,
+  },
+  {
+    slug: "blokpilot-landing",
+    title: "BlokPilot · Product site",
+    summary: {
+      en: "The marketing site for BlokPilot. It explains the product to developers with no technical background, lets them try a live demo, and covers pricing and onboarding, in six languages with light and dark themes.",
+      "sr-Latn": "Prezentacioni sajt za BlokPilot. Objašnjava proizvod investitorima bez tehničkog znanja, daje im demo verziju uživo i pokriva cene i uvođenje, na šest jezika, sa svetlom i tamnom temom.",
+    },
+    image: blokpilotLanding,
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
+    liveUrl: "https://blokpilot.com",
+    caseStudy: "blokpilot",
   },
   {
     slug: "taskcivic-landing",

@@ -29,5 +29,21 @@
     "zitadel": "Sign-in and identity",
     "minio": "Photo storage",
     "caption": "Every city runs the same containers on its own private network, with its own databases. Only the edge is shared, and it routes each city's domains to that city's instance."
+  },
+  "blokpilotDiagram": {
+    "buyersTitle": "Buyers",
+    "buyers": "The public site, no account needed",
+    "staffTitle": "Sales team",
+    "staff": "The admin panel, by invitation",
+    "edge": "One per server: TLS, routing and per-IP rate limits",
+    "instance": "One developer's instance",
+    "perDeveloper": "repeated for every developer",
+    "web": "Next.js: public site and admin panel",
+    "api": "Express · Prisma, and the 3D tour builder",
+    "postgres": "Projects, units, inquiries",
+    "zitadel": "Staff sign-in",
+    "minio": "Photos, floor plans, 3D models",
+    "claude": "Called by the API, only when staff start a tour from a floor plan",
+    "caption": "Every developer runs the same images on a private network with separate databases. When staff change something buyers see, the API asks the web app to refresh only the pages it affects."
   }
 }

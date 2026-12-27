@@ -29,5 +29,21 @@
     "zitadel": "Prijava i identitet",
     "minio": "Skladište fotografija",
     "caption": "Svaki grad pokreće iste kontejnere na sopstvenoj privatnoj mreži, sa sopstvenim bazama. Deli se samo ivica, koja domene svakog grada usmerava na njegovu instancu."
+  },
+  "blokpilotDiagram": {
+    "buyersTitle": "Kupci",
+    "buyers": "Javni sajt, bez naloga",
+    "staffTitle": "Prodajni tim",
+    "staff": "Admin panel, po pozivu",
+    "edge": "Jedan po serveru: TLS, rutiranje i ograničenja po IP adresi",
+    "instance": "Instanca jednog investitora",
+    "perDeveloper": "ponavlja se za svakog investitora",
+    "web": "Next.js: javni sajt i admin panel",
+    "api": "Express · Prisma, i izrada 3D obilazaka",
+    "postgres": "Projekti, stanovi, upiti",
+    "zitadel": "Prijava zaposlenih",
+    "minio": "Fotografije, tlocrti, 3D modeli",
+    "claude": "Poziva ga API, samo kad tim pokrene izradu obilaska iz tlocrta",
+    "caption": "Svaki investitor pokreće iste slike na privatnoj mreži, sa zasebnim bazama. Kad tim promeni nešto što kupci vide, API traži od web aplikacije da osveži samo stranice na koje to utiče."
   }
 }
